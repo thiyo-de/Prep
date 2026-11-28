@@ -9,18 +9,18 @@
 
 | Subject Area | Total Notes | ✅ Modernized | 🟡 Pending | Progress |
 | :--- | :---: | :---: | :---: | :---: |
-| **Reasoning** | 7 | 7 | 0 | **100%** |
-| **General Awareness (Biology)** | 6 | 6 | 0 | **100%** |
-| **English Language** | 6 | 6 | 0 | **100%** |
-| **Total** | **19** | **19** | **0** | **100.0%** |
+| **Reasoning** | 9 | 9 | 0 | **100%** |
+| **General Awareness (Biology)** | 10 | 10 | 0 | **100%** |
+| **English Language** | 8 | 7 | 1 | **87.5%** |
+| **Total** | **27** | **26** | **1** | **96.3%** |
 
 ```text
-Repository Progress: [████████████████████] 100.0% (19 / 19 Notes Complete) 🎉
+Repository Progress: [███████████████████░] 96.3% (26 / 27 Notes Complete)
 ```
 
 ---
 
-## 1. 🧠 Reasoning Notes (7 / 7 Complete — 100%)
+## 1. 🧠 Reasoning Notes (9 / 9 Complete — 100%)
 
 | Code | Note File | Coverage / Models | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -31,10 +31,12 @@ Repository Progress: [███████████████████�
 | **R07** | [`Reasoning/03-R07-Series.md`](Reasoning/03-R07-Series.md) | 45 Models / 40 Qs | ✅ Pass | **✅ Complete** |
 | **R12** | [`Reasoning/04-R12-Finding-the-Missing-Number.md`](Reasoning/04-R12-Finding-the-Missing-Number.md) | 25 Models / 15 Qs | ✅ Pass | **✅ Complete** |
 | **R08** | [`Reasoning/05-R08-Coding-Decoding.md`](Reasoning/05-R08-Coding-Decoding.md) | 35 Models / 15 Qs | ✅ Pass | **✅ Complete** |
+| **R09** | [`Reasoning/06-R09-Word-Formation.md`](Reasoning/06-R09-Word-Formation.md) | 20 Models / 15 Qs | ✅ Pass | **✅ Complete** |
+| **R14** | [`Reasoning/07-R14-Logical-and-Alphabetical-Order.md`](Reasoning/07-R14-Logical-and-Alphabetical-Order.md) | 25 Models / 15 Qs | ✅ Pass | **✅ Complete** |
 
 ---
 
-## 2. 🌿 General Awareness — Biology (6 / 6 Complete — 100%)
+## 2. 🌿 General Awareness — Biology (10 / 10 Complete — 100%)
 
 | Code | Note File | Coverage / Models | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -44,10 +46,14 @@ Repository Progress: [███████████████████�
 | **G11-P4** | [`General Awareness/Biology/04-Body-Movements.md`](General%20Awareness/Biology/04-Body-Movements.md) | 40 Models / 100 Qs | ✅ Pass | **✅ Complete** |
 | **G11-P5** | [`General Awareness/Biology/05-Living-Organisms-Characteristics-and-Habitats.md`](General%20Awareness/Biology/05-Living-Organisms-Characteristics-and-Habitats.md) | 35 Models / 60 Qs | ✅ Pass | **✅ Complete** |
 | **G11-P6** | [`General Awareness/Biology/06-Nutrition-in-Plants.md`](General%20Awareness/Biology/06-Nutrition-in-Plants.md) | 40 Models / 60 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P7** | [`General Awareness/Biology/07-Nutrition-in-Animals.md`](General%20Awareness/Biology/07-Nutrition-in-Animals.md) | 50 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P8** | [`General Awareness/Biology/08-Respiration-in-Organisms.md`](General%20Awareness/Biology/08-Respiration-in-Organisms.md) | 30 Models / 40 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P9** | [`General Awareness/Biology/09-Transportation-in-Animals-and-Plants.md`](General%20Awareness/Biology/09-Transportation-in-Animals-and-Plants.md) | 30 Models / 75 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P10** | [`General Awareness/Biology/10-Microorganisms.md`](General%20Awareness/Biology/10-Microorganisms.md) | 65 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
 
 ---
 
-## 3. 📖 English Language Notes (6 / 6 Complete — 100%)
+## 3. 📖 English Language Notes (7 / 8 Complete — 87.5%)
 
 | Code | Note File | Coverage / Scope | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -57,3 +63,5 @@ Repository Progress: [███████████████████�
 | **EF4** | [`English/04-English-Fundamentals-Detailed.md`](English/04-English-Fundamentals-Detailed.md) | 1,214 lines / 28-Page Register / 30 Qs | ✅ Pass | **✅ Complete** |
 | **EF5** | [`English/05-Tenses-Detailed.md`](English/05-Tenses-Detailed.md) | 1,398 lines / 68-Page Register / 20 Qs | ✅ Pass | **✅ Complete** |
 | **EF6** | [`English/06-Subject-Verb-Agreement-Detailed.md`](English/06-Subject-Verb-Agreement-Detailed.md) | 1,653 lines / 104-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch5** | [`English/07-Conjunctions-Detailed.md`](English/07-Conjunctions-Detailed.md) | 1,449 lines / 28-Page Register / 50 Models / 45 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch6** | [`English/08-Nouns-Detailed.md`](English/08-Nouns-Detailed.md) | 432 lines / Pending (Excluded by request) | ⏳ — | **🟡 Pending** |

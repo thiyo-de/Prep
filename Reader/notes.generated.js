@@ -85,6 +85,62 @@ export const noteDocuments = [
     "path": "Notes/General Awareness/Biology/06-Nutrition-in-Plants.md"
   },
   {
+    "id": "notes-biology-07",
+    "title": "Biology: Nutrition in animals",
+    "icon": "dna",
+    "subtitle": "English + Tamil digestion, teeth, enzymes, animal feeding, 50 worked models, and 100 source questions with corrections.",
+    "label": "Biology: Animal nutrition",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Nutrition in animals",
+    "path": "Notes/General Awareness/Biology/07-Nutrition-in-Animals.md"
+  },
+  {
+    "id": "notes-biology-08",
+    "title": "Biology: Respiration in organisms",
+    "icon": "dna",
+    "subtitle": "English + Tamil cellular respiration, breathing, gas exchange, 30 worked models, and all 40 source questions with corrections.",
+    "label": "Biology: Respiration",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Respiration in organisms",
+    "path": "Notes/General Awareness/Biology/08-Respiration-in-Organisms.md"
+  },
+  {
+    "id": "notes-biology-09",
+    "title": "Biology: Transportation in animals & plants",
+    "icon": "dna",
+    "subtitle": "English + Tamil blood circulation, excretion, plant transport, 30 worked models, and all 75 source questions with corrections.",
+    "label": "Biology: Transportation",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Transportation in animals & plants",
+    "path": "Notes/General Awareness/Biology/09-Transportation-in-Animals-and-Plants.md"
+  },
+  {
+    "id": "notes-biology-10",
+    "title": "Biology: Microorganisms",
+    "icon": "dna",
+    "subtitle": "English + Tamil microbial groups, diseases, fermentation, preservation, nitrogen cycle, 65 worked models and all 100 source questions with corrections.",
+    "label": "Biology: Microorganisms",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Microorganisms",
+    "path": "Notes/General Awareness/Biology/10-Microorganisms.md"
+  },
+  {
     "id": "notes-reasoning-rf1",
     "title": "Reasoning: Letters & numbers (RF1)",
     "icon": "brain",
@@ -181,6 +237,18 @@ export const noteDocuments = [
     "path": "Notes/Reasoning/06-R09-Word-Formation.md"
   },
   {
+    "id": "notes-reasoning-r14",
+    "title": "Reasoning: Logical & alphabetical order (R14)",
+    "icon": "brain",
+    "subtitle": "English + Tamil dictionary order, positions, event sequences, answer priority, 25 worked models and 15 independent questions.",
+    "label": "R14: Logical & alphabetical order",
+    "group": "Study notes",
+    "subject": "Reasoning",
+    "folders": [],
+    "noteLabel": "Logical & alphabetical order (R14)",
+    "path": "Notes/Reasoning/07-R14-Logical-and-Alphabetical-Order.md"
+  },
+  {
     "id": "notes-english-ef1",
     "title": "English: Sentences & parts of speech (EF1)",
     "icon": "book-open",
@@ -251,5 +319,17 @@ export const noteDocuments = [
     "folders": [],
     "noteLabel": "Subject-verb agreement (EF6)",
     "path": "Notes/English/06-Subject-Verb-Agreement-Detailed.md"
+  },
+  {
+    "id": "notes-english-conjunctions",
+    "title": "English: Conjunctions",
+    "icon": "pencil-line",
+    "subtitle": "English + Tamil lessons, all 28 PDF pages, 50 worked models, source corrections, 30 practice questions and a 15-question checkpoint.",
+    "label": "English: Conjunctions",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Conjunctions",
+    "path": "Notes/English/07-Conjunctions-Detailed.md"
   }
 ];
