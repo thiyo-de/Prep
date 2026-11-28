@@ -11,11 +11,11 @@
 | :--- | :---: | :---: | :---: | :---: |
 | **Reasoning** | 9 | 9 | 0 | **100%** |
 | **General Awareness (Biology)** | 10 | 10 | 0 | **100%** |
-| **English Language** | 8 | 7 | 1 | **87.5%** |
-| **Total** | **27** | **26** | **1** | **96.3%** |
+| **English Language** | 8 | 8 | 0 | **100%** |
+| **Total** | **27** | **27** | **0** | **100.0%** |
 
 ```text
-Repository Progress: [███████████████████░] 96.3% (26 / 27 Notes Complete)
+Repository Progress: [████████████████████] 100.0% (27 / 27 Notes Complete) 🎉
 ```
 
 ---
@@ -53,7 +53,7 @@ Repository Progress: [███████████████████�
 
 ---
 
-## 3. 📖 English Language Notes (7 / 8 Complete — 87.5%)
+## 3. 📖 English Language Notes (8 / 8 Complete — 100%)
 
 | Code | Note File | Coverage / Scope | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -64,4 +64,4 @@ Repository Progress: [███████████████████�
 | **EF5** | [`English/05-Tenses-Detailed.md`](English/05-Tenses-Detailed.md) | 1,398 lines / 68-Page Register / 20 Qs | ✅ Pass | **✅ Complete** |
 | **EF6** | [`English/06-Subject-Verb-Agreement-Detailed.md`](English/06-Subject-Verb-Agreement-Detailed.md) | 1,653 lines / 104-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch5** | [`English/07-Conjunctions-Detailed.md`](English/07-Conjunctions-Detailed.md) | 1,449 lines / 28-Page Register / 50 Models / 45 Qs | ✅ Pass | **✅ Complete** |
-| **E-Ch6** | [`English/08-Nouns-Detailed.md`](English/08-Nouns-Detailed.md) | 432 lines / Pending (Excluded by request) | ⏳ — | **🟡 Pending** |
+| **E-Ch6** | [`English/08-Nouns-Detailed.md`](English/08-Nouns-Detailed.md) | 1,456 lines / 33-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |

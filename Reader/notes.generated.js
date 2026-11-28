@@ -141,6 +141,20 @@ export const noteDocuments = [
     "path": "Notes/General Awareness/Biology/10-Microorganisms.md"
   },
   {
+    "id": "notes-biology-11",
+    "title": "Biology: Cell structure & functions",
+    "icon": "dna",
+    "subtitle": "English + Tamil cell types, osmosis, organelles, cell division, 65 worked models and all 100 source questions with corrections.",
+    "label": "Biology: Cells",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Cell structure & functions",
+    "path": "Notes/General Awareness/Biology/11-Cell-Structure-and-Functions.md"
+  },
+  {
     "id": "notes-reasoning-rf1",
     "title": "Reasoning: Letters & numbers (RF1)",
     "icon": "brain",
@@ -331,5 +345,17 @@ export const noteDocuments = [
     "folders": [],
     "noteLabel": "Conjunctions",
     "path": "Notes/English/07-Conjunctions-Detailed.md"
+  },
+  {
+    "id": "notes-english-nouns",
+    "title": "English: Nouns detailed notes",
+    "icon": "book-open",
+    "subtitle": "English + Tamil lessons, all 33 PDF pages, 55 worked models, source corrections, 30 practice questions and a 15-question checkpoint.",
+    "label": "English: Nouns",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Nouns detailed notes",
+    "path": "Notes/English/08-Nouns-Detailed.md"
   }
 ];
