@@ -140,11 +140,11 @@
 
 ## R07 — Series (verbal)
 
-- [ ] Required calculation recall from Maths/RF1: operations, odd/even numbers, primes, squares and cubes
-- [ ] Number-series differences, ratios, squares and cubes
-- [ ] Letter and alphanumeric series
-- [ ] Alternating and interleaved patterns
-- [ ] Missing/wrong terms and trends
+- [x] Required calculation recall from Maths/RF1: operations, odd/even numbers, primes, squares and cubes
+- [x] Number-series differences, ratios, squares and cubes
+- [x] Letter and alphanumeric series
+- [x] Alternating and interleaved patterns
+- [x] Missing/wrong terms and trends
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
