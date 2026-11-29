@@ -162,11 +162,11 @@
 
 ## R08 — Coding-Decoding
 
-- [ ] Letter shifts, reversal and alphabet-position codes
-- [ ] Number and symbol codes
-- [ ] Word/substitution codes
-- [ ] Mixed-case letter and number matching
-- [ ] Multi-step code applications
+- [x] Letter shifts, reversal and alphabet-position codes
+- [x] Number and symbol codes
+- [x] Word/substitution codes
+- [x] Mixed-case letter and number matching
+- [x] Multi-step code applications
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
