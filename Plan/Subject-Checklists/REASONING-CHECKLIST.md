@@ -152,9 +152,9 @@
 
 ## R12 — Finding the Missing Number
 
-- [ ] Missing numbers in rows, columns and grids
-- [ ] Number figures and grouped relations
-- [ ] Arithmetic-rule consistency across examples
+- [x] Missing numbers in rows, columns and grids
+- [x] Number figures and grouped relations
+- [x] Arithmetic-rule consistency across examples
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
