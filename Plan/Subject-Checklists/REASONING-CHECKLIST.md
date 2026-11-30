@@ -174,9 +174,9 @@
 
 ## R09 — Word Formation
 
-- [ ] Word building from given letters
-- [ ] Letter-frequency and repetition limits
-- [ ] Valid-word and jumbling questions
+- [x] Word building from given letters
+- [x] Letter-frequency and repetition limits
+- [x] Valid-word and jumbling questions
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
