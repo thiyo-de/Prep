@@ -184,9 +184,9 @@
 
 ## R14 — Arrangement of Words in a Logical Order (Alphabetical Order)
 
-- [ ] Dictionary/alphabetical order
-- [ ] First-different-letter comparison
-- [ ] Logical order of events and word groups
+- [x] Dictionary/alphabetical order
+- [x] First-different-letter comparison
+- [x] Logical order of events and word groups
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
