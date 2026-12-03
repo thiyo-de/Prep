@@ -40,6 +40,7 @@ const iconMap = {
   check: 'check',
   clock: 'clock',
   sidebar: 'sidebar-simple',
+  'sign-out': 'sign-out',
   x: 'x'
 };
 function icon(name) {
@@ -418,6 +419,7 @@ function openConnect() { $('auth-error').textContent = ''; $('token').value = de
 
 buildNav();
 $('search-icon').innerHTML = icon('search'); $('menu').innerHTML = icon('menu'); $('focus').innerHTML = icon('focus');
+if ($('logout')) { $('logout').innerHTML = icon('sign-out'); $('logout').hidden = local; }
 if ($('sidebar-collapse')) $('sidebar-collapse').innerHTML = '<i class="ph ph-sidebar-simple desktop-icon" aria-hidden="true"></i><i class="ph ph-x mobile-icon" aria-hidden="true"></i>';
 if ($('sidebar-expand')) $('sidebar-expand').innerHTML = icon('sidebar');
 resetCopyButton(); $('pdf').innerHTML = `${icon('download')}<span>Download PDF</span>`; $('save').innerHTML = `${icon('save')}<span>Save to GitHub</span>`;
