@@ -397,5 +397,53 @@ export const noteDocuments = [
     "folders": [],
     "noteLabel": "Pronouns detailed notes",
     "path": "Notes/English/09-Pronouns-Detailed.md"
+  },
+  {
+    "id": "notes-english-voice",
+    "title": "English: Active & passive voice",
+    "icon": "pencil-line",
+    "subtitle": "English + Tamil lessons, all 96 PDF pages, 65 worked models, source corrections, 20 practice questions and a 15-question checkpoint.",
+    "label": "English: Voice",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Active & passive voice",
+    "path": "Notes/English/10-Active-and-Passive-Voice-Detailed.md"
+  },
+  {
+    "id": "notes-english-speech",
+    "title": "English: Direct & indirect speech",
+    "icon": "pencil-line",
+    "subtitle": "English + Tamil lessons, all 101 PDF pages, pronoun/tense backshift, worked models, practice and checkpoint.",
+    "label": "English: Narration",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Direct & indirect speech",
+    "path": "Notes/English/11-Direct-and-Indirect-Speech-Detailed.md"
+  },
+  {
+    "id": "notes-english-question-tags",
+    "title": "English: Question tags",
+    "icon": "pencil-line",
+    "subtitle": "English + Tamil lessons, all 20 PDF pages, polarity, contractions, hidden negatives, worked models and checkpoint.",
+    "label": "English: Question tags",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Question tags",
+    "path": "Notes/English/12-Question-Tags-Detailed.md"
+  },
+  {
+    "id": "notes-english-adjectives",
+    "title": "English: Adjectives & determiners",
+    "icon": "book-open",
+    "subtitle": "English + Tamil lessons, all 31 PDF pages, degrees, little/few, fair comparisons, OSASCOMP order and checkpoint.",
+    "label": "English: Adjectives",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Adjectives & determiners",
+    "path": "Notes/English/13-Adjectives-Detailed.md"
   }
 ];

@@ -11,11 +11,11 @@
 | :--- | :---: | :---: | :---: | :---: |
 | **Reasoning** | 9 | 9 | 0 | **100%** |
 | **General Awareness (Biology)** | 13 | 13 | 0 | **100%** |
-| **English Language** | 9 | 9 | 0 | **100%** |
-| **Total** | **31** | **31** | **0** | **100.0%** |
+| **English Language** | 13 | 13 | 0 | **100%** |
+| **Total** | **35** | **35** | **0** | **100.0%** |
 
 ```text
-Repository Progress: [████████████████████] 100.0% (31 / 31 Notes Complete) 🎉
+Repository Progress: [████████████████████] 100.0% (35 / 35 Notes Complete) 🎉
 ```
 
 ---
@@ -56,7 +56,7 @@ Repository Progress: [███████████████████�
 
 ---
 
-## 3. 📖 English Language Notes (9 / 9 Complete — 100%)
+## 3. 📖 English Language Notes (13 / 13 Complete — 100%)
 
 | Code | Note File | Coverage / Scope | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -69,3 +69,7 @@ Repository Progress: [███████████████████�
 | **E-Ch5** | [`English/07-Conjunctions-Detailed.md`](English/07-Conjunctions-Detailed.md) | 1,449 lines / 28-Page Register / 50 Models / 45 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch6** | [`English/08-Nouns-Detailed.md`](English/08-Nouns-Detailed.md) | 1,456 lines / 33-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch7** | [`English/09-Pronouns-Detailed.md`](English/09-Pronouns-Detailed.md) | 1,217 lines / 33-Page Register / 40 Models / 45 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch8** | [`English/10-Active-and-Passive-Voice-Detailed.md`](English/10-Active-and-Passive-Voice-Detailed.md) | 1,560 lines / 96-Page Register / 65 Models / 35 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch9** | [`English/11-Direct-and-Indirect-Speech-Detailed.md`](English/11-Direct-and-Indirect-Speech-Detailed.md) | 1,170 lines / 101-Page Register / Models + 15 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch10** | [`English/12-Question-Tags-Detailed.md`](English/12-Question-Tags-Detailed.md) | 554 lines / 20-Page Register / Models + Practice | ✅ Pass | **✅ Complete** |
+| **E-Ch11** | [`English/13-Adjectives-Detailed.md`](English/13-Adjectives-Detailed.md) | 663 lines / 31-Page Register / Models + Practice | ✅ Pass | **✅ Complete** |
