@@ -266,3 +266,39 @@ test('full-screen global loader overlay is active during load and removed when s
     assert.equal(loader.getAttribute('aria-busy'), 'false');
   } finally { close(); }
 });
+
+test('copy markdown copies full active document text and resets feedback cleanly', async () => {
+  const { w, $, close } = await setup({ settle: false });
+  try {
+    assert.equal($('copy').disabled, true);
+    await waitFor(() => !$('copy').disabled);
+    assert.match($('copy').textContent, /Copy Markdown/);
+
+    const copied = [];
+    Object.defineProperty(w.navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: async value => { copied.push(value); } }
+    });
+
+    w.document.querySelector('.task-check').click();
+    $('search').value = 'Primes'; $('search').dispatchEvent(new w.Event('input'));
+    $('copy').click();
+    await waitFor(() => $('copy').textContent.includes('Copied!'));
+
+    assert.equal(copied.length, 1);
+    assert.equal(copied[0], fixture.replace('[ ] Fractions', '[x] Fractions'));
+    assert.match($('notice').textContent, /Copied full Markdown to clipboard/);
+
+    $('refresh').click();
+    await waitFor(() => !$('copy').disabled && $('copy').textContent.includes('Copy Markdown'));
+
+    Object.defineProperty(w.navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: async () => { throw new Error('denied'); } }
+    });
+    w.document.execCommand = () => false;
+    $('copy').click();
+    await waitFor(() => $('notice').classList.contains('error'));
+    assert.match($('notice').textContent, /Could not copy automatically/);
+  } finally { close(); }
+});

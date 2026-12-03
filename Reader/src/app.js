@@ -21,6 +21,7 @@ const iconMap = {
   briefcase: 'briefcase',
   help: 'question',
   search: 'magnifying-glass',
+  copy: 'copy',
   download: 'download-simple',
   save: 'floppy-disk',
   moon: 'moon',
@@ -45,7 +46,7 @@ function icon(name) {
   const ph = iconMap[name] || name || 'book-bookmark';
   return `<i class="ph ph-${ph}" aria-hidden="true"></i>`;
 }
-let token = autoToken, connectedUser = autoToken ? 'thiyo-de' : '', authVersion = 0, offline = false, damagedDraft = null, pdfBusy = false, current = null, base = null, text = '', conflict = false, busy = false, loadVersion = 0, sections = [];
+let token = autoToken, connectedUser = autoToken ? 'thiyo-de' : '', authVersion = 0, offline = false, damagedDraft = null, pdfBusy = false, copyTimer = 0, current = null, base = null, text = '', conflict = false, busy = false, loadVersion = 0, sections = [];
 const draftKey = id => `prep:draft:v1:${id}`;
 const storage = {
   get(key) { try { return localStorage.getItem(key); } catch { return null; } },
@@ -206,7 +207,7 @@ function updateStatus(saved = '') {
   $('save').innerHTML = `${icon('save')}<span>${busy ? 'Saving…' : token ? 'Save to GitHub' : 'Connect to save'}</span>`;
   $('remaining').disabled = !tasks.length;
   $('refresh').disabled = busy;
-  $('pdf').disabled = pdfBusy; $('export').disabled = false;
+  $('pdf').disabled = pdfBusy; $('export').disabled = false; $('copy').disabled = false;
   for (const input of $('content').querySelectorAll('.task-check')) input.disabled = busy || conflict || damagedDraft !== null;
   $('conflict').hidden = !conflict;
   for (const section of sections) {
@@ -299,7 +300,7 @@ async function loadDocument(id, { discard = false } = {}) {
   document.title = `${current.title} / Prep`;
   $('source').href = githubUrl(current);
   $('search').value = ''; $('remaining').checked = false; $('conflict').hidden = true;
-  $('save').disabled = true; $('pdf').disabled = true; $('export').disabled = true;
+  $('save').disabled = true; $('pdf').disabled = true; $('export').disabled = true; $('copy').disabled = true; resetCopyButton();
   $('metric').textContent = 'Loading…'; $('percentage').textContent = ''; $('progress').value = 0;
   $('save-status').textContent = 'Loading document…'; $('content').innerHTML = '<div class="loading"><div class="spinner" aria-hidden="true"></div><p class="loading-title">Opening your study document…</p><p class="loading-sub">Fetching live syllabus from GitHub</p></div>';
   $('outline').replaceChildren(); notice();
@@ -366,6 +367,36 @@ function download(blob, name) {
   const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
 }
 function exportMarkdown() { if (base) download(new Blob([text], { type: 'text/markdown;charset=utf-8' }), `${current.id}${dirty() ? '-draft' : ''}.md`); }
+function resetCopyButton() {
+  clearTimeout(copyTimer); copyTimer = 0;
+  if ($('copy')) $('copy').innerHTML = `${icon('copy')}<span>Copy Markdown</span>`;
+}
+async function writeClipboard(value) {
+  if (navigator.clipboard?.writeText) {
+    try { await navigator.clipboard.writeText(value); return; } catch { /* fall through to textarea fallback */ }
+  }
+  const area = document.createElement('textarea');
+  area.value = value;
+  area.setAttribute('readonly', '');
+  area.style.cssText = 'position:fixed;top:-9999px;opacity:0;';
+  document.body.append(area);
+  area.select();
+  const copied = document.execCommand?.('copy');
+  area.remove();
+  if (!copied) throw new Error('Clipboard unavailable');
+}
+async function copyMarkdown() {
+  if (!base) return;
+  try {
+    await writeClipboard(text);
+    resetCopyButton();
+    $('copy').innerHTML = `${icon('check')}<span>Copied!</span>`;
+    copyTimer = setTimeout(resetCopyButton, 2000);
+    notice('Copied full Markdown to clipboard.');
+  } catch {
+    notice('Could not copy automatically. Use Export Markdown below to download a copy.', true);
+  }
+}
 function confirmDiscard() {
   return new Promise(resolve => {
     $('confirm-copy').textContent = 'This removes the local draft for this document. Export it first if you want to keep a copy. The GitHub file will not be changed.';
@@ -389,7 +420,7 @@ buildNav();
 $('search-icon').innerHTML = icon('search'); $('menu').innerHTML = icon('menu'); $('focus').innerHTML = icon('focus');
 if ($('sidebar-collapse')) $('sidebar-collapse').innerHTML = '<i class="ph ph-sidebar-simple desktop-icon" aria-hidden="true"></i><i class="ph ph-x mobile-icon" aria-hidden="true"></i>';
 if ($('sidebar-expand')) $('sidebar-expand').innerHTML = icon('sidebar');
-$('pdf').innerHTML = `${icon('download')}<span>Download PDF</span>`; $('save').innerHTML = `${icon('save')}<span>Save to GitHub</span>`;
+resetCopyButton(); $('pdf').innerHTML = `${icon('download')}<span>Download PDF</span>`; $('save').innerHTML = `${icon('save')}<span>Save to GitHub</span>`;
 
 function toggleSidebar(force) {
   const isCollapsed = force !== undefined ? force : !document.body.classList.contains('sidebar-collapsed');
@@ -473,6 +504,7 @@ $('refresh').addEventListener('click', () => loadDocument(current?.id || 'plan')
 $('recovery-export').addEventListener('click', () => { if (damagedDraft !== null) download(new Blob([damagedDraft], { type: 'application/json;charset=utf-8' }), `${current.id}-draft-recovery.json`); });
 $('recovery-discard').addEventListener('click', refresh);
 $('export').addEventListener('click', exportMarkdown); $('conflict-export').addEventListener('click', exportMarkdown);
+$('copy').addEventListener('click', copyMarkdown);
 $('content').addEventListener('change', event => {
   if (!event.target.matches('.task-check') || busy || conflict || damagedDraft !== null || !base) return;
   text = toggleTask(text, event.target.dataset.taskLine, event.target.checked);
