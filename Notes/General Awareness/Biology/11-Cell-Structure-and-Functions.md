@@ -64,6 +64,46 @@ Page numbers mean PDF positions, including the cover. Repeated English/Tamil sli
 
 ---
 
+### 1.1 Master Architecture Flowchart — Cell Boundaries, Organelles & Division
+
+```text
+═══════════════════════════════════════════════════════════════════════════════
+        CELL ARCHITECTURE, MEMBRANE TRANSPORT, ORGANELLES & DIVISION MAP
+═══════════════════════════════════════════════════════════════════════════════
+
+                 ┌──────────────────────────────────────────────┐
+                 │ 1. CELL IDENTITY & BOUNDARIES                │
+                 │ • Hooke (1665 cork) · Leeuwenhoek (living) · │
+                 │   Brown (1831 nucleus) · Virchow (from cells)│
+                 │ • Prokaryote: Nucleoid + 70S (50S+30S)       │
+                 │ • Eukaryote: True nucleus + 80S (60S+40S)    │
+                 │ • Plant: Cellulose wall + Plastids + Big Vac │
+                 └──────────────────────┬───────────────────────┘
+                                        ▼
+┌──────────────────────────────────────┬──────────────────────────────────────┐
+│ 2. OSMOSIS & TRANSPORT DIRECTIONS    │ 3. ORGANELLE PRODUCTION PIPELINE     │
+├──────────────────────────────────────┼──────────────────────────────────────┤
+│ • Diffusion: Gas/solute down gradient│ • Nucleus (DNA/Genes) → Commands     │
+│ • Osmosis: Water across membrane     │ • Ribosome → Protein synthesis       │
+│ • HYPERTONIC out → Water OUT → Shrink│ • RER (Proteins) / SER (Lipids, Detox│
+│   (Plant contents pull = Plasmolysis)│ • Golgi → Sort, modify & package     │
+│ • HYPOTONIC out → Water IN → Swell   │ • Lysosome → Hydrolytic recycling    │
+│   (Plant turgid; animal may burst)   │ • Mitochondrion (Cristae) → ATP      │
+│ • ISOTONIC → Equal rate; no net shift│ • Plastids: Chloroplast (Mg in Chl), │
+└──────────────────────────────────────┘   Chromoplast, Leucoplast (storage)  │
+                                       │ • Vacuole (Tonoplast) / Contractile  │
+                                       └──────────────────┬───────────────────┘
+                                                          ▼
+                 ┌──────────────────────────────────────────────┐
+                 │ 4. CELL CONTINUITY                           │
+                 │ • Mitosis: Equational (Growth & repair)      │
+                 │ • Meiosis: Reductional (Halves sets n → 2n)  │
+                 └──────────────────────────────────────────────┘
+═══════════════════════════════════════════════════════════════════════════════
+```
+
+---
+
 ## 2. 📘 What is a cell? | செல் என்றால் என்ன?
 
 ### 2.1 Basic unit and division of labour
@@ -1850,3 +1890,40 @@ For this 15-question checkpoint, **11/15** is above 70%; **12/15** is 80%. Recor
 
 **Related revision:** [Microorganisms](10-Microorganisms.md), [Nutrition in Plants](06-Nutrition-in-Plants.md), [Respiration in Organisms](08-Respiration-in-Organisms.md), [Transportation in Animals and Plants](09-Transportation-in-Animals-and-Plants.md).
 
+---
+
+## 20. 🎯 10-Point Master Cell Biology Quality Checklist
+
+| # | Diagnostic Standard | Core Biological Fact / Pair | Common Exam Trap to Avoid | Status |
+| :-: | :--- | :--- | :--- | :-: |
+| **01** | **Discoverer–Contribution Pairs** | Hooke (**1665**, dead cork) · Leeuwenhoek (**living cells**) · Brown (**1831**, nucleus) · Schleiden & Schwann (**cell theory**) · **Virchow** (*omnis cellula e cellula*). | Attributing living-cell discovery to Hooke or cell-from-cell division to Schwann alone. | [ ] |
+| **02** | **Prokaryote vs Eukaryote Boundaries** | Prokaryotes have a membrane-less **nucleoid** and **70S ($50\text{S}+30\text{S}$)** ribosomes; eukaryotes have a true nucleus and **80S ($60\text{S}+40\text{S}$)** ribosomes. | Assuming prokaryotes lack DNA or ribosomes simply because they lack a nuclear envelope. | [ ] |
+| **03** | **Wall vs Plasma Membrane** | **Plasma membrane** is selectively permeable (lipids + proteins); plant **cell wall** (cellulose) adds rigid structural support outside it. | Treating the cellulose cell wall as selectively controlling cytoplasm entry like the membrane. | [ ] |
+| **04** | **Osmosis Direction (Hyper/Hypo/Iso)** | **Hypertonic** outside $\to$ water leaves (**shrink / plasmolysis**); **Hypotonic** outside $\to$ water enters (**swell / turgid**); **Isotonic** $\to$ no net movement. | Reversing water flow by confusing high solute concentration with high free water concentration. | [ ] |
+| **05** | **Membrane-Count Organelle Sorting** | Double membrane: **Nucleus, Mitochondria, Plastids** · Single membrane: **ER, Golgi, Lysosomes, Vacuole (tonoplast)** · Membrane-less: **Ribosomes, Centrosome**. | Placing ribosomes inside single-membrane lists or calling the tonoplast an outer cell wall. | [ ] |
+| **06** | **Chromatin, Chromosome & Gene** | **DNA** holds sequence segments (**genes**); loose **chromatin** condenses into **chromosomes** before division; **nucleolus** makes rRNA (no membrane). | Treating chromatin and chromosomes as different chemical molecules, or mixing *nucleoid* with *nucleolus*. | [ ] |
+| **07** | **Protein/Lipid Export Pipeline** | **Ribosome $\to$ RER $\to$ Golgi apparatus** (packaging/dispatch) $\to$ membrane/secretion; **SER** synthesises lipids and detoxifies poisons in liver cells. | Claiming Golgi apparatus synthesises proteins from amino acids independently of ribosomes. | [ ] |
+| **08** | **Mitochondria & Plastid Pigments** | **Mitochondria** (cristae folds, own DNA) produce **ATP**; **Chloroplasts** (own DNA, **Mg** in chlorophyll) photosynthesise; **Leucoplasts** store starch/oil/protein. | Thinking plant cells lack mitochondria because they already possess chloroplasts. | [ ] |
+| **09** | **Vacuole Specialisations** | Large central plant vacuole enclosed by **tonoplast** maintains turgor; **contractile vacuole** (*Amoeba*) expels excess water (osmoregulation). | Calling vacuoles completely empty holes without solutes or enzymes. | [ ] |
+| **10** | **Mitosis vs Meiosis Outcomes** | **Mitosis** keeps chromosome set equal ($2n \to 2n$, growth/repair); **Meiosis** halves chromosome number ($2n \to n$, gametes/variation). | Confusing DNA duplication in interphase with doubling the species chromosome count after mitosis. | [ ] |
+
+---
+
+## 21. 🌉 Curriculum Forward Bridge — Cells to Tissues & Biodiversity
+
+```text
+┌────────────────────────┐      ┌────────────────────────┐      ┌────────────────────────┐
+│  10: Microorganisms    │ ───► │  11: Cell Structure &  │ ───► │  12: Tissues           │
+│  Unicellular Microbes  │      │      Functions         │      │  Specialised Cell      │
+│  Prokaryotes vs Fungi  │      │  Organelles, Osmosis,  │      │  Groups: Xylem, Bone,  │
+└────────────────────────┘      │  Mitosis & Meiosis     │      │  Muscle & Neurons      │
+                                └────────────────────────┘      └───────────┬────────────┘
+                                                                            │
+                                                                            ▼
+                                                                ┌────────────────────────┐
+                                                                │  13: Diversity in      │
+                                                                │      Living Organisms  │
+                                                                └────────────────────────┘
+```
+
+- **From Single Cells (Ch 11) to Coordinated Tissues (Ch 12):** In this chapter you saw how organelles divide labour *inside one cell*. **[Chapter 12 — Tissues](12-Tissues.md)** scales that principle up to multicellular bodies—showing how plant meristems, xylem/phloem, epithelial linings, bone, blood, muscle, and neurons specialise their shape and wall/matrix to perform tissue-level jobs.

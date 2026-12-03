@@ -155,6 +155,34 @@ export const noteDocuments = [
     "path": "Notes/General Awareness/Biology/11-Cell-Structure-and-Functions.md"
   },
   {
+    "id": "notes-biology-12",
+    "title": "Biology: Tissues",
+    "icon": "dna",
+    "subtitle": "English + Tamil plant and animal tissues, cell division, all 342 PDF pages, 60 worked models and all 100 source questions with corrections.",
+    "label": "Biology: Tissues",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Tissues",
+    "path": "Notes/General Awareness/Biology/12-Tissues.md"
+  },
+  {
+    "id": "notes-biology-13",
+    "title": "Biology: Diversity in living organisms",
+    "icon": "dna",
+    "subtitle": "English + Tamil classification, kingdoms, plant and animal groups, all 285 PDF pages, 60 worked models and all 100 source questions with corrections.",
+    "label": "Biology: Diversity",
+    "group": "Study notes",
+    "subject": "General Awareness",
+    "folders": [
+      "Biology"
+    ],
+    "noteLabel": "Diversity in living organisms",
+    "path": "Notes/General Awareness/Biology/13-Diversity-in-Living-Organisms.md"
+  },
+  {
     "id": "notes-reasoning-rf1",
     "title": "Reasoning: Letters & numbers (RF1)",
     "icon": "brain",
@@ -357,5 +385,17 @@ export const noteDocuments = [
     "folders": [],
     "noteLabel": "Nouns detailed notes",
     "path": "Notes/English/08-Nouns-Detailed.md"
+  },
+  {
+    "id": "notes-english-pronouns",
+    "title": "English: Pronouns detailed notes",
+    "icon": "book-open",
+    "subtitle": "English + Tamil lessons, all 33 PDF pages, 40 worked models, source corrections, 30 practice questions and a 15-question checkpoint.",
+    "label": "English: Pronouns",
+    "group": "Study notes",
+    "subject": "English",
+    "folders": [],
+    "noteLabel": "Pronouns detailed notes",
+    "path": "Notes/English/09-Pronouns-Detailed.md"
   }
 ];

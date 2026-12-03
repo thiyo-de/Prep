@@ -10,12 +10,12 @@
 | Subject Area | Total Notes | ✅ Modernized | 🟡 Pending | Progress |
 | :--- | :---: | :---: | :---: | :---: |
 | **Reasoning** | 9 | 9 | 0 | **100%** |
-| **General Awareness (Biology)** | 10 | 10 | 0 | **100%** |
-| **English Language** | 8 | 8 | 0 | **100%** |
-| **Total** | **27** | **27** | **0** | **100.0%** |
+| **General Awareness (Biology)** | 13 | 13 | 0 | **100%** |
+| **English Language** | 9 | 9 | 0 | **100%** |
+| **Total** | **31** | **31** | **0** | **100.0%** |
 
 ```text
-Repository Progress: [████████████████████] 100.0% (27 / 27 Notes Complete) 🎉
+Repository Progress: [████████████████████] 100.0% (31 / 31 Notes Complete) 🎉
 ```
 
 ---
@@ -36,7 +36,7 @@ Repository Progress: [███████████████████�
 
 ---
 
-## 2. 🌿 General Awareness — Biology (10 / 10 Complete — 100%)
+## 2. 🌿 General Awareness — Biology (13 / 13 Complete — 100%)
 
 | Code | Note File | Coverage / Models | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -50,10 +50,13 @@ Repository Progress: [███████████████████�
 | **G11-P8** | [`General Awareness/Biology/08-Respiration-in-Organisms.md`](General%20Awareness/Biology/08-Respiration-in-Organisms.md) | 30 Models / 40 Source + 15 Qs | ✅ Pass | **✅ Complete** |
 | **G11-P9** | [`General Awareness/Biology/09-Transportation-in-Animals-and-Plants.md`](General%20Awareness/Biology/09-Transportation-in-Animals-and-Plants.md) | 30 Models / 75 Source + 15 Qs | ✅ Pass | **✅ Complete** |
 | **G11-P10** | [`General Awareness/Biology/10-Microorganisms.md`](General%20Awareness/Biology/10-Microorganisms.md) | 65 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P11** | [`General Awareness/Biology/11-Cell-Structure-and-Functions.md`](General%20Awareness/Biology/11-Cell-Structure-and-Functions.md) | 65 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P12** | [`General Awareness/Biology/12-Tissues.md`](General%20Awareness/Biology/12-Tissues.md) | 60 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
+| **G11-P13** | [`General Awareness/Biology/13-Diversity-in-Living-Organisms.md`](General%20Awareness/Biology/13-Diversity-in-Living-Organisms.md) | 60 Models / 100 Source + 15 Qs | ✅ Pass | **✅ Complete** |
 
 ---
 
-## 3. 📖 English Language Notes (8 / 8 Complete — 100%)
+## 3. 📖 English Language Notes (9 / 9 Complete — 100%)
 
 | Code | Note File | Coverage / Scope | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -65,3 +68,4 @@ Repository Progress: [███████████████████�
 | **EF6** | [`English/06-Subject-Verb-Agreement-Detailed.md`](English/06-Subject-Verb-Agreement-Detailed.md) | 1,653 lines / 104-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch5** | [`English/07-Conjunctions-Detailed.md`](English/07-Conjunctions-Detailed.md) | 1,449 lines / 28-Page Register / 50 Models / 45 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch6** | [`English/08-Nouns-Detailed.md`](English/08-Nouns-Detailed.md) | 1,456 lines / 33-Page Register / 55 Models / 45 Qs | ✅ Pass | **✅ Complete** |
+| **E-Ch7** | [`English/09-Pronouns-Detailed.md`](English/09-Pronouns-Detailed.md) | 1,217 lines / 33-Page Register / 40 Models / 45 Qs | ✅ Pass | **✅ Complete** |
