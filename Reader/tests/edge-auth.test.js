@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { JSDOM } from 'jsdom';
 import { handleAuthRequest, signSession, verifySession } from '../netlify/edge-functions/auth.js';
 
 const testEnv = {
@@ -115,4 +116,46 @@ test('edge auth rejects tampered/expired cookies and logout clears session cooki
   assert.equal(outRes.status, 303);
   assert.equal(outRes.headers.get('location'), '/login');
   assert.match(outRes.headers.get('set-cookie') || '', /Max-Age=0/);
+});
+
+test('login page uses Satoshi font and toggles password visibility cleanly', async () => {
+  const loginRes = await handleAuthRequest(new Request('https://example.netlify.app/login?error=1'), makeContext(), makeEnv());
+  assert.equal(loginRes.status, 200);
+  const html = await loginRes.text();
+  assert.match(html, /api\.fontshare\.com\/v2\/css\?f\[\]=satoshi/);
+  assert.match(html, /--font-satoshi:\s*'Satoshi'/);
+  assert.match(loginRes.headers.get('content-security-policy') || '', /script-src 'self'/);
+
+  const scriptRes = await handleAuthRequest(new Request('https://example.netlify.app/__auth/login.js'), makeContext(), makeEnv());
+  assert.equal(scriptRes.status, 200);
+  assert.match(scriptRes.headers.get('content-type') || '', /application\/javascript/);
+  const scriptText = await scriptRes.text();
+
+  const dom = new JSDOM(html, { url: 'https://example.netlify.app/login', runScripts: 'outside-only' });
+  const { window: w } = dom;
+  w.eval(scriptText);
+  const input = w.document.getElementById('password');
+  const toggle = w.document.getElementById('toggle-password');
+  const showEye = toggle.querySelector('[data-eye="show"]');
+  const hideEye = toggle.querySelector('[data-eye="hide"]');
+
+  assert.equal(input.type, 'password');
+  assert.equal(toggle.getAttribute('aria-pressed'), 'false');
+  assert.equal(showEye.hasAttribute('hidden'), false);
+  assert.equal(hideEye.hasAttribute('hidden'), true);
+
+  toggle.click();
+  assert.equal(input.type, 'text');
+  assert.equal(toggle.getAttribute('aria-pressed'), 'true');
+  assert.equal(toggle.getAttribute('aria-label'), 'Hide password');
+  assert.equal(showEye.hasAttribute('hidden'), true);
+  assert.equal(hideEye.hasAttribute('hidden'), false);
+
+  toggle.click();
+  assert.equal(input.type, 'password');
+  assert.equal(toggle.getAttribute('aria-pressed'), 'false');
+  assert.equal(toggle.getAttribute('aria-label'), 'Show password');
+  assert.equal(showEye.hasAttribute('hidden'), false);
+  assert.equal(hideEye.hasAttribute('hidden'), true);
+  w.close();
 });

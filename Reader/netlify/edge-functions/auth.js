@@ -128,6 +128,35 @@ function cookieFlags(requestUrl) {
   return `Path=/; HttpOnly${secure}; SameSite=Lax`;
 }
 
+function renderLoginScript() {
+  const js = `
+const toggle = document.getElementById('toggle-password');
+const input = document.getElementById('password');
+if (toggle && input) {
+  const showIcon = toggle.querySelector('[data-eye="show"]');
+  const hideIcon = toggle.querySelector('[data-eye="hide"]');
+  toggle.addEventListener('click', () => {
+    const visible = input.type === 'text';
+    input.type = visible ? 'password' : 'text';
+    toggle.setAttribute('aria-pressed', String(!visible));
+    toggle.setAttribute('aria-label', visible ? 'Show password' : 'Hide password');
+    if (showIcon) showIcon.toggleAttribute('hidden', !visible);
+    if (hideIcon) hideIcon.toggleAttribute('hidden', visible);
+    input.focus({ preventScroll: true });
+  });
+}
+`.trim();
+
+  return new Response(js, {
+    status: 200,
+    headers: {
+      'Content-Type': 'application/javascript; charset=utf-8',
+      'Cache-Control': 'no-store',
+      'X-Content-Type-Options': 'nosniff'
+    }
+  });
+}
+
 function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {}) {
   const safeNext = escapeHtml(safeNextPath(next));
   const alertHtml = error
@@ -142,54 +171,65 @@ function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {})
   <meta name="robots" content="noindex, nofollow" />
   <title>Sign in / Prep Reader</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0c120f;
-      --panel: #131b17;
-      --border: #233028;
-      --ink: #eef2ee;
-      --muted: #93a198;
-      --accent: #7da68b;
-      --accent-ink: #0c120f;
-      --danger-bg: rgba(235, 111, 111, 0.12);
-      --danger-border: rgba(235, 111, 111, 0.4);
-      --danger-ink: #f29d9d;
+      --font-satoshi: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --bg: #101614;
+      --panel: #17211d;
+      --border: #293831;
+      --ink: #ebf3ec;
+      --text: #c7d4cb;
+      --muted: #8b9c92;
+      --accent: #9bd2a8;
+      --accent-soft: #1d3326;
+      --accent-ink: #101614;
+      --error-bg: rgba(255, 170, 161, 0.12);
+      --error-border: rgba(255, 170, 161, 0.4);
+      --error: #ffaaa1;
+      --shadow-lg: 0 14px 34px -4px rgba(0, 0, 0, 0.55);
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; min-height: 100%; }
     body {
-      margin: 0;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       padding: 20px;
-      background: radial-gradient(circle at top right, #18251e 0%, var(--bg) 55%);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-satoshi);
+      font-size: 14px;
+      -webkit-font-smoothing: antialiased;
     }
     .card {
       width: 100%;
-      max-width: 400px;
+      max-width: 408px;
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 32px 28px;
-      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
+      box-shadow: var(--shadow-lg);
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 10px;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
       font-weight: 700;
       font-size: 16px;
+      color: var(--ink);
       letter-spacing: -0.01em;
     }
     .brand-dot {
       width: 28px;
       height: 28px;
       border-radius: 8px;
-      display: grid;
-      place-items: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       background: var(--accent);
       color: var(--accent-ink);
       font-weight: 800;
@@ -206,21 +246,24 @@ function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {})
       margin: 0 0 8px;
       font-size: 22px;
       font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
     }
     p {
       margin: 0 0 22px;
       font-size: 13.5px;
-      line-height: 1.5;
+      line-height: 1.55;
       color: var(--muted);
     }
     .alert {
       margin-bottom: 16px;
       padding: 10px 12px;
       border-radius: 8px;
-      background: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-      color: var(--danger-ink);
+      background: var(--error-bg);
+      border: 1px solid var(--error-border);
+      color: var(--error);
       font-size: 13px;
+      font-weight: 500;
     }
     label {
       display: block;
@@ -229,35 +272,59 @@ function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {})
       color: var(--muted);
       margin-bottom: 6px;
     }
+    .field { margin-bottom: 16px; }
     input[type="text"],
     input[type="email"],
     input[type="password"] {
       width: 100%;
       padding: 11px 12px;
-      margin-bottom: 16px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--ink);
+      font-family: inherit;
       font-size: 14px;
       outline: none;
     }
-    input:focus {
-      border-color: var(--accent);
+    input:focus { border-color: var(--accent); }
+    .password-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
     }
-    button {
+    .password-wrap input { padding-right: 44px; }
+    .eye-btn {
+      position: absolute;
+      right: 6px;
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .eye-btn:hover:not(:disabled) { color: var(--ink); background: var(--accent-soft); }
+    .eye-btn svg { width: 18px; height: 18px; }
+    .eye-btn [hidden] { display: none; }
+    .submit-btn {
       width: 100%;
       padding: 11px 16px;
       border: 0;
       border-radius: 8px;
       background: var(--accent);
       color: var(--accent-ink);
+      font-family: inherit;
       font-size: 14px;
       font-weight: 700;
       cursor: pointer;
       margin-top: 4px;
     }
-    button:hover:not(:disabled) { filter: brightness(1.06); }
+    .submit-btn:hover:not(:disabled) { filter: brightness(1.06); }
     button:disabled { opacity: 0.5; cursor: not-allowed; }
   </style>
 </head>
@@ -270,13 +337,24 @@ function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {})
     ${alertHtml}
     <form method="POST" action="/__auth/login">
       <input type="hidden" name="next" value="${safeNext}" />
-      <label for="username">Username or email</label>
-      <input id="username" name="username" type="text" autocomplete="username" required autofocus ${formDisabled} />
-      <label for="password">Password</label>
-      <input id="password" name="password" type="password" autocomplete="current-password" required ${formDisabled} />
-      <button type="submit" ${formDisabled}>Sign in</button>
+      <div class="field">
+        <label for="username">Username or email</label>
+        <input id="username" name="username" type="text" autocomplete="username" required autofocus ${formDisabled} />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="current-password" required ${formDisabled} />
+          <button id="toggle-password" class="eye-btn" type="button" aria-label="Show password" aria-pressed="false" ${formDisabled}>
+            <svg data-eye="show" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M247.31,124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57,61.26,162.88,48,128,48S61.43,61.26,36.34,86.35C17.51,105.18,9,124,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208s66.57-13.26,91.66-38.34c18.83-18.83,27.3-37.61,27.65-38.4A8,8,0,0,0,247.31,124.76ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.47,133.47,0,0,1,25,128,133.33,133.33,0,0,1,48.07,97.25C70.33,75.19,97.22,64,128,64s57.67,11.19,79.93,33.25A133.46,133.46,0,0,1,231.05,128C223.84,141.46,192.43,192,128,192Zm0-112a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Z"/></svg>
+            <svg data-eye="hide" hidden viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M53.92,34.62A8,8,0,1,0,42.08,45.38L61.32,66.55C25,88.84,9.38,123.2,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208a127.11,127.11,0,0,0,52.07-10.76l22,24.14a8,8,0,1,0,11.84-10.76Zm58.81,64.68,26.86,29.55A16,16,0,0,1,112.73,99.3ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.16,133.16,0,0,1,25,128c4.69-8.79,19.66-33.39,47.35-49.38l18,19.75A48,48,0,0,0,157.63,167l11.2,12.32A111.39,111.39,0,0,1,128,192Zm119.31-60.75c-.35.79-8.82,19.58-27.65,38.41a133.59,133.59,0,0,1-16.84,14.54,8,8,0,0,1-9.66-12.74,117.34,117.34,0,0,0,15.17-13.11A133.33,133.33,0,0,0,231.05,128C223.84,114.54,192.43,64,128,64a110.73,110.73,0,0,0-26.47,3.19,8,8,0,1,1-3.79-15.55A126.75,126.75,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41A8,8,0,0,1,247.31,131.25Z"/></svg>
+          </button>
+        </div>
+      </div>
+      <button class="submit-btn" type="submit" ${formDisabled}>Sign in</button>
     </form>
   </main>
+  <script src="/__auth/login.js" defer></script>
 </body>
 </html>`;
 
@@ -287,7 +365,7 @@ function renderLoginPage({ error = '', misconfigured = false, next = '/' } = {})
       'Cache-Control': 'no-store',
       'X-Frame-Options': 'DENY',
       'X-Content-Type-Options': 'nosniff',
-      'Content-Security-Policy': "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'"
+      'Content-Security-Policy': "default-src 'none'; script-src 'self'; img-src 'self'; style-src 'unsafe-inline' https://api.fontshare.com; font-src https://cdn.fontshare.com; form-action 'self'; base-uri 'none'"
     }
   });
 }
@@ -314,8 +392,9 @@ export async function handleAuthRequest(request, context, envGetter) {
   const url = new URL(request.url);
   const path = url.pathname;
 
-  // Allow tab favicon cleanly without leaking any app logic or note data.
+  // Allow tab favicon and login toggle script cleanly without leaking app logic or note data.
   if (path === '/favicon.svg') return context.next();
+  if (path === '/__auth/login.js') return renderLoginScript();
 
   const envUser = getEnv('AUTH_USER');
   const envPass = getEnv('AUTH_PASS');
