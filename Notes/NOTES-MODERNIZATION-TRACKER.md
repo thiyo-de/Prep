@@ -9,13 +9,13 @@
 
 | Subject Area | Total Notes | ✅ Modernized | 🟡 Pending | Progress |
 | :--- | :---: | :---: | :---: | :---: |
-| **Reasoning** | 9 | 9 | 0 | **100%** |
+| **Reasoning** | 28 | 28 | 0 | **100%** |
 | **General Awareness (Biology)** | 13 | 13 | 0 | **100%** |
-| **English Language** | 13 | 13 | 0 | **100%** |
-| **Total** | **35** | **35** | **0** | **100.0%** |
+| **English Language** | 20 | 20 | 0 | **100%** |
+| **Total** | **61** | **61** | **0** | **100.0%** |
 
 ```text
-Repository Progress: [████████████████████] 100.0% (35 / 35 Notes Complete) 🎉
+Repository Progress: [████████████████████] 100.0% (61 / 61 Notes Complete) 🎉
 ```
 
 ---
@@ -33,6 +33,25 @@ Repository Progress: [███████████████████�
 | **R08** | [`Reasoning/05-R08-Coding-Decoding.md`](Reasoning/05-R08-Coding-Decoding.md) | 35 Models / 15 Qs | ✅ Pass | **✅ Complete** |
 | **R09** | [`Reasoning/06-R09-Word-Formation.md`](Reasoning/06-R09-Word-Formation.md) | 20 Models / 15 Qs | ✅ Pass | **✅ Complete** |
 | **R14** | [`Reasoning/07-R14-Logical-and-Alphabetical-Order.md`](Reasoning/07-R14-Logical-and-Alphabetical-Order.md) | 25 Models / 15 Qs | ✅ Pass | **✅ Complete** |
+| **R03** | [`Reasoning/08-R03-Symbols-and-Notations.md`](Reasoning/08-R03-Symbols-and-Notations.md) | 837 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R13** | [`Reasoning/09-R13-Arithmetical-Problems.md`](Reasoning/09-R13-Arithmetical-Problems.md) | 358 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R02** | [`Reasoning/10-R02-Blood-Relationships.md`](Reasoning/10-R02-Blood-Relationships.md) | 370 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R05** | [`Reasoning/11-R05-Direction-and-Distance.md`](Reasoning/11-R05-Direction-and-Distance.md) | 355 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R06** | [`Reasoning/12-R06-Calendars-Dates-and-Clocks.md`](Reasoning/12-R06-Calendars-Dates-and-Clocks.md) | 467 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R16** | [`Reasoning/13-R16-Logical-Venn-Diagrams.md`](Reasoning/13-R16-Logical-Venn-Diagrams.md) | 371 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R10** | [`Reasoning/14-R10-Syllogisms-Statements-and-Conclusions.md`](Reasoning/14-R10-Syllogisms-Statements-and-Conclusions.md) | 408 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R11** | [`Reasoning/15-R11-Ranking-Arrangements-and-Puzzles.md`](Reasoning/15-R11-Ranking-Arrangements-and-Puzzles.md) | 477 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R15** | [`Reasoning/16-R15-Cubes-and-Dice.md`](Reasoning/16-R15-Cubes-and-Dice.md) | 355 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R17** | [`Reasoning/17-R17-Figure-Counting.md`](Reasoning/17-R17-Figure-Counting.md) | 365 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R19** | [`Reasoning/18-R19-Non-Verbal-Series.md`](Reasoning/18-R19-Non-Verbal-Series.md) | 354 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R20** | [`Reasoning/19-R20-Non-Verbal-Analogy.md`](Reasoning/19-R20-Non-Verbal-Analogy.md) | 352 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R21** | [`Reasoning/20-R21-Non-Verbal-Classification.md`](Reasoning/20-R21-Non-Verbal-Classification.md) | 299 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R22** | [`Reasoning/21-R22-Mirror-and-Water-Images.md`](Reasoning/21-R22-Mirror-and-Water-Images.md) | 357 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R23** | [`Reasoning/22-R23-Paper-Cutting-Folding-and-Punching.md`](Reasoning/22-R23-Paper-Cutting-Folding-and-Punching.md) | 357 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R24** | [`Reasoning/23-R24-Completion-of-Figural-Patterns.md`](Reasoning/23-R24-Completion-of-Figural-Patterns.md) | 361 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R25** | [`Reasoning/24-R25-Embedded-Figures.md`](Reasoning/24-R25-Embedded-Figures.md) | 298 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R26** | [`Reasoning/25-R26-Deviating-Figures.md`](Reasoning/25-R26-Deviating-Figures.md) | 306 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **R18** | [`Reasoning/26-R18-Miscellaneous-and-Analytical-Reasoning.md`](Reasoning/26-R18-Miscellaneous-and-Analytical-Reasoning.md) | 1086 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
 
 ---
 
@@ -73,3 +92,10 @@ Repository Progress: [███████████████████�
 | **E-Ch9** | [`English/11-Direct-and-Indirect-Speech-Detailed.md`](English/11-Direct-and-Indirect-Speech-Detailed.md) | 1,170 lines / 101-Page Register / Models + 15 Qs | ✅ Pass | **✅ Complete** |
 | **E-Ch10** | [`English/12-Question-Tags-Detailed.md`](English/12-Question-Tags-Detailed.md) | 554 lines / 20-Page Register / Models + Practice | ✅ Pass | **✅ Complete** |
 | **E-Ch11** | [`English/13-Adjectives-Detailed.md`](English/13-Adjectives-Detailed.md) | 663 lines / 31-Page Register / Models + Practice | ✅ Pass | **✅ Complete** |
+| **E-Ch12** | [`English/14-Adverbs-Detailed.md`](English/14-Adverbs-Detailed.md) | 618 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch13** | [`English/15-Prepositions-Detailed.md`](English/15-Prepositions-Detailed.md) | 744 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch14** | [`English/16-Types-of-Sentences-Detailed.md`](English/16-Types-of-Sentences-Detailed.md) | 408 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch15** | [`English/17-Figures-of-Speech-Detailed.md`](English/17-Figures-of-Speech-Detailed.md) | 790 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch16** | [`English/18-Grammar-Rules-Revision-and-Verb-Patterns.md`](English/18-Grammar-Rules-Revision-and-Verb-Patterns.md) | 1531 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch17** | [`English/19-Phrases-and-Clauses-Detailed.md`](English/19-Phrases-and-Clauses-Detailed.md) | 746 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E-Ch18** | [`English/20-Punctuation-Detailed.md`](English/20-Punctuation-Detailed.md) | 834 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
