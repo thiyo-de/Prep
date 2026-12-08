@@ -11,16 +11,16 @@
 | :--- | :---: | :---: | :---: | :---: |
 | **Reasoning** | 28 | 28 | 0 | **100%** |
 | **General Awareness (Biology)** | 13 | 13 | 0 | **100%** |
-| **English Language** | 20 | 20 | 0 | **100%** |
-| **Total** | **61** | **61** | **0** | **100.0%** |
+| **English Language** | 31 | 31 | 0 | **100%** |
+| **Total** | **72** | **72** | **0** | **100.0%** |
 
 ```text
-Repository Progress: [████████████████████] 100.0% (61 / 61 Notes Complete) 🎉
+Repository Progress: [████████████████████] 100.0% (72 / 72 Notes Complete) 🎉
 ```
 
 ---
 
-## 1. 🧠 Reasoning Notes (9 / 9 Complete — 100%)
+## 1. 🧠 Reasoning Notes (28 / 28 Complete — 100%)
 
 | Code | Note File | Coverage / Models | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -75,7 +75,7 @@ Repository Progress: [███████████████████�
 
 ---
 
-## 3. 📖 English Language Notes (13 / 13 Complete — 100%)
+## 3. 📖 English Language Notes (31 / 31 Complete — 100%)
 
 | Code | Note File | Coverage / Scope | Tests | Status |
 | :---: | :--- | :---: | :---: | :---: |
@@ -99,3 +99,14 @@ Repository Progress: [███████████████████�
 | **E-Ch16** | [`English/18-Grammar-Rules-Revision-and-Verb-Patterns.md`](English/18-Grammar-Rules-Revision-and-Verb-Patterns.md) | 1531 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
 | **E-Ch17** | [`English/19-Phrases-and-Clauses-Detailed.md`](English/19-Phrases-and-Clauses-Detailed.md) | 746 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
 | **E-Ch18** | [`English/20-Punctuation-Detailed.md`](English/20-Punctuation-Detailed.md) | 834 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E01** | [`English/21-E01-Common-Errors.md`](English/21-E01-Common-Errors.md) | 489 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E02** | [`English/22-E02-Sentence-Improvement.md`](English/22-E02-Sentence-Improvement.md) | 403 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E05** | [`English/23-E05-Fill-in-the-Blanks.md`](English/23-E05-Fill-in-the-Blanks.md) | 344 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E06** | [`English/24-E06-Synonyms.md`](English/24-E06-Synonyms.md) | 376 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E07** | [`English/25-E07-Antonyms.md`](English/25-E07-Antonyms.md) | 378 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E08** | [`English/26-E08-One-Word-Substitution.md`](English/26-E08-One-Word-Substitution.md) | 440 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E09** | [`English/27-E09-Idioms-Phrases-and-Phrasal-Verbs.md`](English/27-E09-Idioms-Phrases-and-Phrasal-Verbs.md) | 391 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E10** | [`English/28-E10-Spelling-and-Confusing-Words.md`](English/28-E10-Spelling-and-Confusing-Words.md) | 410 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E11** | [`English/29-E11-Sentence-Arrangement.md`](English/29-E11-Sentence-Arrangement.md) | 350 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E12** | [`English/30-E12-Cloze-Test.md`](English/30-E12-Cloze-Test.md) | 382 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
+| **E13** | [`English/31-E13-Reading-Comprehension.md`](English/31-E13-Reading-Comprehension.md) | 456 lines / Flowchart + 10-Pt Checklist | ✅ Pass | **✅ Complete** |
