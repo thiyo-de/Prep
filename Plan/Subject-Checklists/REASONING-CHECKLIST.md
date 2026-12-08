@@ -194,9 +194,9 @@
 
 ## R03 — Symbols & Notations
 
-- [ ] Symbol substitution for mathematical operations
-- [ ] Interchange of signs/numbers and equation checking
-- [ ] Comparison symbols and inequality chains
+- [x] Symbol substitution for mathematical operations
+- [x] Interchange of signs/numbers and equation checking
+- [x] Comparison symbols and inequality chains
 
 > 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
 
