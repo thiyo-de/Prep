@@ -1,72 +1,32 @@
-# English: Detailed Subject Checklist
+# English checklist
 
-> **Grammar Foundations & Examination Question Types Tracker**  
-> Use this checklist alongside the [Master Study Plan](../FINAL-PLAN-NOV2026-MAY2027.md) and [Study Resources Guide](../STUDY-RESOURCES.md).  
-> Review rules & status codes: [Index & Completion Guide](README.md).
+[Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
----
+**Evening · 2 hours 45 minutes after typing, including breaks.** Start after you finish Maths. Keep reading, grammar and vocabulary inside this session.
 
-### ⏱ Time Allocations & Priorities
+## Where to start
 
-- 🌆 **November–March (Daily 90 min):** 20 min vocabulary (10 new words + reviews) + 30 min grammar lesson/notes + 40 min practice/corrections.
-- 🎯 **April–May Revision (Daily 90 min):** 20 min vocabulary reviews + 40 min mixed timed sets + 30 min corrections.
-- 📖 **Vocabulary Target:** Learn **10 new words daily**, review after **1, 3, 7, and 21 days**, and use each word in an active sentence. Start short reading alongside foundations.
+Read “The train leaves at six.” Who or what is the sentence about? **The train** is the subject. **Leaves** is the verb. Now replace *the train* with *the trains*. The verb changes to *leave*.
 
----
+| Lesson | Chapter | What to try |
+|---|---|---|
+| Sentences and parts of speech | EF1 | Find the subject and verb in a short sentence. |
+| Nouns and words that describe them | EF2 | Replace a noun with a pronoun. Check what the pronoun refers to. |
+| Verbs and tenses | EF3 | Say the same thing about yesterday, today and tomorrow. |
+| Errors, corrections and blanks | E01, E02, E05 | Read the whole sentence. Explain your choice. |
+| Voice and reported speech | E03, E04 | Find who did the action or said the words. Keep the meaning when you rewrite it. |
+| Vocabulary and spelling | E06–E10 | Use a new word in a sentence. Recall its meaning the next day. |
+| Reading and sentence order | E11–E13 | Look for links between sentences. Point to the words that support your answer. |
 
-### 🏛️ The Four Pillars of English Mastery
+## How to practise
 
-| Pillar | Core Skill & Demonstration Requirement |
-|:---|:---|
-| 📝 **1. Grammar Foundations** | Identify sentence structure, parts of speech, verb forms, tenses, subject-verb agreement, and syntax rules. Explain *why* a construction is correct. |
-| 📚 **2. Active Vocabulary** | Understand meanings in context, spelling, synonyms/antonyms, collocations (e.g. *make a decision*), idioms, and phrasal verbs. |
-| 🔍 **3. Reading & Sentence Parsing** | Decode sentence actors, actions, pronoun references, negative words, transitional markers, tone, and inferences. |
-| ⏱ **4. PYQ Practice & Tests** | Solve easy exercises $\to$ untimed PYQs $\to$ timed mixed sets. Explain why the correct option works and why distractors fail. |
+1. Follow PDF days 91–166 and page 33. Write one example of each rule in your own words.
+2. Try 10–15 easy questions. Aim for 70% correct on your own, then try past questions. Explain why the other choices fail.
+3. Once a week, use 15 minutes of this session for a timed set. Keep track of repeated mistakes and confusing words.
 
----
+**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
 
-### 🔍 Question-Type Prerequisite Map
-
-| Exam Chapter | Prerequisite Grammar / Vocabulary Foundation |
-|:---|:---|
-| **E01 / E02:** Common Errors & Sentence Improvement | Matching **EF1–EF3** rule, sentence structure, word usage, and collocations |
-| **E05:** Fill in the Blanks | Required word class/form, grammar, collocation, and complete sentence context |
-| **E03:** Active & Passive Voice | Subject-object identification, transitive verbs, tense-wise auxiliary changes |
-| **E04:** Direct & Indirect Speech | Reporting verbs, pronoun shifts, tense backshifting rules, and time/place adverbs |
-| **E06–E10:** Vocabulary Chapters | Meanings, prefixes/suffixes, spelling rules; learn idioms and phrasal verbs as units |
-| **E11:** Sentence Arrangement (Para Jumbles) | Sentence openers, pronoun references, logical connectors, and chronological flow |
-| **E12:** Cloze Test | Passage-wide tone/theme, contextual grammar, sentence-to-sentence links |
-| **E13:** Comprehension Test | Evidence-based reading, identifying stated facts, main idea, and author's tone |
-
----
-
-### 🏷️ Error Classification & Immediate Repair
-
-| Error Type | Root Cause Analysis | Mandatory Repair Action |
-|:---|:---|:---|
-| 📘 **Grammar** | Did not know or misapplied the grammatical rule/structure. | Revisit matching **EF** topic; solve 5 easy sentence drills. |
-| 📗 **Vocabulary** | Did not know the word meaning, spelling, or collocation. | Record word + meaning + example sentence; review at 1/3/7/21 days. |
-| 📙 **Comprehension** | Knew vocabulary but misparsed sentence link or inference. | Paraphrase passage sentence-by-sentence; underline textual evidence. |
-| ⏱ **Execution** | Misread instruction ("incorrect" vs "correct"), rushed, or guessed. | Note trap in error notebook; retry question calmly. |
-
----
-
-### 📋 Standard 6-Step Study Protocol
-
-1. **Understand:** Watch lesson + note down meaning, rule, and one clear example sentence.
-2. **Recognise:** Identify the grammar rule, collocation, or question type in test items.
-3. **Easy Gate:** Solve 10–15 easy textbook questions. **Reach $\ge$ 70% unaided** before attempting PYQs.
-4. **PYQ Practice:** Attempt chapter PYQs before opening solutions; analyze distractor options.
-5. **Timed Test:** Take timed weekly test; track attempted, accuracy, and net marks in error notebook.
-6. **Spaced Re-Solve:** Re-solve error questions without notes at **Day 7** and **Day 21**.
-
-> [!NOTE]
-> **Ticking Rule:** Tick (`- [ ]` $\to$ `- [x]`) a subtopic only after you can explain the grammar rule or apply the skill independently. Completed checkboxes represent verified learning.
-
----
-
-## EF1 — English basics: sentences and parts of speech
-
+## EF1 · Sentences and parts of speech
 
 ### Words and sentences
 
@@ -76,16 +36,16 @@
 - [ ] Statements, questions, commands and exclamations
 - [ ] Capital letters and basic punctuation
 
-### Sentence understanding — begin with easy text
+### Understand a short sentence
 
 - [ ] Who/what the sentence is about, the action/state and basic time clues
 - [ ] Positive/negative meaning and question instructions: correct, incorrect, except and most appropriate
 - [ ] Simple pronoun references and links showing addition, contrast, reason and result
 - [ ] Restating a simple sentence in your own words without changing its meaning
 
-Apply these skills in short reading throughout preparation. Detailed connector/pronoun rules remain in EF2; paragraph-level exam applications remain in E11–E13.
+Use a short passage to practise. See EF2 for pronouns and connecting words, then E11–E13 for longer passages.
 
-### Parts of speech — introductory recognition
+### Recognise parts of speech
 
 - [ ] Noun: names of people, places, things and ideas
 - [ ] Pronoun: reference to people and things
@@ -97,11 +57,9 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Interjection: short expressions of feeling
 - [ ] Word function in context: the same word used in different roles
 
-> 📊 **Foundation Record:** Easy: `__/__` | 7-Day Review: `__` | 21-Day Review: `__` | Next Repair: `__`
+> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
----
-
-## EF2 — Grammar basics: nouns, pronouns and modifiers
+## EF2 · Nouns, pronouns and describing words
 
 ### Nouns
 
@@ -165,13 +123,11 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Common interjections and their meanings in context
 - [ ] Punctuation and appropriate usage
 
-> ℹ️ Detailed verb rules belong to EF3 below. Apply these foundations later in E01/E02/E05 rather than relearning them as separate courses.
+> See EF3 for verbs. Use these rules later in E01, E02 and E05.
 
-> 📊 **Foundation Record:** Easy: `__/__` | 7-Day Review: `__` | 21-Day Review: `__` | Next Repair: `__`
+> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
----
-
-## EF3 — Grammar basics: verbs, tenses and agreement
+## EF3 · Verbs, tenses and agreement
 
 ### Verbs
 
@@ -204,11 +160,9 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Phrases/clauses and simple, compound and complex sentences
 - [ ] Modifiers, parallelism and sentence-structure errors
 
-> 📊 **Foundation Record:** Easy: `__/__` | 7-Day Review: `__` | 21-Day Review: `__` | Next Repair: `__`
+> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
----
-
-## E01 — Common Errors
+## E01 · Common Errors
 
 - [ ] Noun, pronoun, article and determiner errors
 - [ ] Verb forms, tenses and subject-verb agreement errors
@@ -216,32 +170,26 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Sentence structure, modifiers and parallelism
 - [ ] Error identification, correction and no-error cases
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E02 — Improvement of Sentences
+## E02 · Improvement of Sentences
 
 - [ ] Grammar-based sentence improvement
 - [ ] Vocabulary, collocation and meaning-based improvement
 - [ ] Concise and parallel sentence structures
 - [ ] No-improvement cases
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E05 — Fill in the Blanks
+## E05 · Fill in the Blanks
 
 - [ ] Grammar-based blanks
 - [ ] Vocabulary and collocation-based blanks
 - [ ] Single/multiple blanks and whole-sentence meaning
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E03 — Transformation of Sentences (Active/Passive)
+## E03 · Transformation of Sentences (Active/Passive)
 
 - [ ] Active/passive structure and object requirements
 - [ ] Tense-wise passive forms
@@ -249,11 +197,9 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Questions and sentences with two objects
 - [ ] Meaning preservation and unsuitable passive constructions
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E04 — Direct/Indirect Speech
+## E04 · Direct/Indirect Speech
 
 - [ ] Reporting verbs and reported statements
 - [ ] Pronoun and time/place changes
@@ -261,84 +207,68 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Yes/no and wh-questions
 - [ ] Commands, requests, advice and exclamations
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E06 — Synonyms
+## E06 · Synonyms
 
 - [ ] Word meanings and word classes
 - [ ] Synonyms in context
 - [ ] Close meanings and usage differences
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E07 — Antonyms
+## E07 · Antonyms
 
 - [ ] Antonyms in context
 - [ ] Prefixes and opposite meanings
 - [ ] Confusing antonym pairs
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E08 — One Word Substitution/Group of Words
+## E08 · One Word Substitution/Group of Words
 
 - [ ] People, occupations and character traits
 - [ ] Places, groups and fields of study
 - [ ] Actions, situations and other course/PYQ word groups
 - [ ] Similar substitutions and contextual usage
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E09 — Idioms/Phrases
+## E09 · Idioms/Phrases
 
 - [ ] Idioms and their contextual meanings
 - [ ] Common phrases and collocations
 - [ ] Phrasal verbs and meaning changes
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E10 — Selection of misspelt word/correctly spelt word
+## E10 · Spelling
 
 - [ ] Spelling patterns and common misspellings
 - [ ] Prefixes, suffixes and confusing word forms
 - [ ] Homonyms, homophones and commonly confused words
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E11 — Arrangement of Sentences
+## E11 · Arrangement of Sentences
 
 - [ ] Arrangement of sentence parts
 - [ ] Paragraph openings and closing sentences
 - [ ] Pronoun references, connectors and linking pairs
 - [ ] Time order, cause/effect and logical sequence
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E12 — Cloze Test
+## E12 · Cloze Test
 
 - [ ] Passage context and overall meaning
 - [ ] Grammar, vocabulary and collocation clues
 - [ ] Connections across sentences
 - [ ] Completed-passage consistency
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## E13 — Comprehension Test
+## E13 · Comprehension Test
 
 - [ ] Short stories and simple passages first
 - [ ] Stated facts and supporting evidence
@@ -348,6 +278,6 @@ Apply these skills in short reading throughout preparation. Detailed connector/p
 - [ ] Reports, editorials and current-affairs passages
 - [ ] Multiple-passage timed practice
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ---

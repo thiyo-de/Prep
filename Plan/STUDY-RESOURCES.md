@@ -1,60 +1,42 @@
-# 📚 Study Resources: Use What You Have
+# Study materials
 
-> **Core Rule:** Stick to **one primary course** and **one PYQ source** per subject, plus **one test series platform**. Do not hoard materials or buy redundant courses.\
-> **Quick Links:** [📅 Master Plan](FINAL-PLAN-NOV2026-MAY2027.md) · [✅ Subject Checklists](Subject-Checklists/README.md)
+[Study plan](FINAL-PLAN-NOV2026-MAY2027.md) · [Daily practice](DAILY-FOUNDATION-DRILLS.md) · [Subject checklists](Subject-Checklists/README.md)
 
----
+Use your teacher’s course, one set of past questions per subject and one place to take practice tests.
 
-## 🔄 The Single Universal Study Cycle
+## What to open first
 
-```
-┌──────────────┐     ┌───────────────────────┐     ┌─────────────────────┐
-│ 1. LESSON    │ ──▶ │ 2. EASY UNTOUCHED SET │ ──▶ │ 3. CHAPTER PYQs     │
-│ Video/Theory │     │ Reach 70%+ Unaided    │     │ Untimed Tier-II/CBT │
-└──────────────┘     └───────────────────────┘     └──────────┬──────────┘
-                                                              │
-                     ┌───────────────────────┐                │
-                     │ 5. RE-SOLVE AT 7 & 21 │ ◀──────────────┘
-                     │ Log Error in Notebook │
-                     └───────────────────────┘
-```
+- **Morning** · Read one topic from the [Food PDF](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=58) or the [Food and Nutrition notes](../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md). After 15 minutes, start Reasoning.
+- **Evening** · Use the [typing checklist](Subject-Checklists/TYPING-CHECKLIST.md) for 15 minutes. Then start Maths.
 
----
+## Find a lesson in the course
 
-## 🎯 Resource Alignment by Subject
+Open the [teacher’s timetable](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf) and look for your subject. Save the video number and where you stopped. Keep separate bookmarks for morning and evening. The numbers below are PDF pages. Work at your own pace.
 
-| Subject | Primary Course / Video Source | Practice & PYQ Source | Study Method |
-|---|---|---|---|
-| 📐 **Maths** | Chandru Maths *(or chosen course)* | Chapter-wise PYQ Book | Understand the method first; solve easy models unaided before timed speed drills. |
-| 🧠 **Reasoning** | Chandru Maths *(or chosen course)* | Chapter-wise PYQ Book | Learn underlying relationships and pattern families; practice 4-step elimination. |
-| 📖 **English** | Foundation Course *(EF1–EF3)* | Chapter-wise PYQ Book | Learn 10 new words daily; master sentence grammar; read 1 daily editorial/passage. |
-| 🌍 **GK / GA** | Topic-wise Audio & Notes | 5-Year PYQ Compilation | Review audio during work hours; test active recall via weekend 30-question quizzes. |
-| 📰 **Current Affairs** | Monthly Compilation / Video | Monthly Quiz Sets | Reserve for Sunday monthly audit blocks; do not spend excessive daily hours. |
-| 💻 **Mock Tests** | Testbook / Chosen Platform | Full Mocks & Sectionals | Use exclusively for scheduled Sunday mocks and 48-hour deep error analysis. |
+| Subject | Start with | PDF pages |
+|---|---|---|
+| [Reasoning](Subject-Checklists/REASONING-CHECKLIST.md) | Letter patterns and directions, then dice | 13–18 |
+| [General Awareness](Subject-Checklists/GK-GA-CHECKLIST.md) | Maps, timelines and key terms, then Indian polity | 13–33 |
+| [Static GK](Subject-Checklists/GK-GA-CHECKLIST.md) | Facts about books, awards, sports and places | 13–21 |
+| [Computers](Subject-Checklists/COMPUTERS-CHECKLIST.md) | Hardware, software and files | 9 and 33 |
+| [Maths](Subject-Checklists/MATHS-CHECKLIST.md) | Basic arithmetic, fractions and tables, then percentages | 18–32 |
+| [English](Subject-Checklists/ENGLISH-CHECKLIST.md) | Sentences, parts of speech and verbs | 22–29 and 33 |
 
----
+## Choose practice questions
 
-## 💡 Troubleshooting: "When You Feel Something Is Missing"
+1. Try easy questions on your own before checking the answers.
+2. Use older exam questions to learn different methods. Use recent papers to practise with a timer.
+3. Check the exam, year, stage and answer key. Keep questions recalled by students separate from official papers.
+4. Check the [exam timings and marks](FINAL-PLAN-NOV2026-MAY2027.md) before starting a test. You can use one section of an older paper at a time.
 
-Before browsing YouTube or buying a new book, pause and diagnose the exact bottleneck:
+## When you get stuck
 
-```
-┌────────────────────────┬────────────────────────────────────────────────────────┐
-│ If the problem is...   │ The exact surgical fix:                                │
-├────────────────────────┼────────────────────────────────────────────────────────┤
-│ 1. Concept Gap         │ Re-watch only the 15-min subtopic, then solve 3 easy   │
-│                        │ models unaided. Do not re-watch the whole course.      │
-├────────────────────────┼────────────────────────────────────────────────────────┤
-│ 2. Vocabulary / Fact   │ Record the specific word/fact in your notebook. Quiz   │
-│                        │ yourself at 24 hours and 7 days.                       │
-├────────────────────────┼────────────────────────────────────────────────────────┤
-│ 3. Speed / Time Issue  │ You need practice under pressure, not more theory.     │
-│                        │ Run 6-minute / 10-question sprint drills.              │
-├────────────────────────┼────────────────────────────────────────────────────────┤
-│ 4. Repeated Mistakes   │ Add the question to your Error Log and re-solve it on  │
-│                        │ Day 7 and Day 21 with zero notes.                      │
-└────────────────────────┴────────────────────────────────────────────────────────┘
-```
+| Problem | Try this |
+|---|---|
+| I don’t know how to start. | Replay the first step, close the video and try three easy examples. |
+| I remember the answer. | Try a new question with different numbers or wording. |
+| I run out of time. | Find the slowest question. Practise skipping it and returning while the section is still open. |
+| I keep making the same mistake. | Write down why. Use the next two practice sessions to work on it. |
+| My video numbers are different. | Match the topic title and save the number shown in your course. |
 
-> **📌 Remember:** Progress comes from questions solved independently and errors corrected permanently—never from collecting new PDFs or rewriting the timetable.
-
+On Sunday, check guesses and skipped questions as well as wrong answers. Try those questions again after 7 and 21 days, or at the next revision session for a subject you’ve finished.

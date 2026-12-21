@@ -1,77 +1,34 @@
-# Reasoning: Detailed Subject Checklist
+# Reasoning checklist
 
-> **Verbal & Non-Verbal Reasoning Syllabus Tracker**  
-> Use this checklist alongside the [Master Study Plan](../FINAL-PLAN-NOV2026-MAY2027.md) and [Study Resources Guide](../STUDY-RESOURCES.md).  
-> Review rules & status codes: [Index & Completion Guide](README.md).
+[Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
----
+**Morning · 1 hour 45 minutes after GK, including breaks.** Finish Reasoning before you start full General Awareness lessons.
 
-### ⏱ Time Allocations & Priorities
+## Where to start
 
-- 🌙 **November–March (Daily 90 min):** 25 min lesson/examples/notes + 45 min active solving + 20 min error revision.
-- 🎯 **April–May Revision (Daily 90 min):** 60 min mixed timed practice sets + 30 min corrections.
-- 🧩 **Core Principle:** Begin with unambiguous instructions, letters, and numbers. In syllogisms and condition-based puzzles, follow strictly supplied premises without adding real-world assumptions. Verbal and non-verbal chapters with similar names use distinct question formats.
+Try B, D, F, H. Each letter moves two places forward, so the next letter is J. Explain the pattern before you check the options.
 
----
+Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dice lesson. Follow PDF days 1–54 in the [study plan](../FINAL-PLAN-NOV2026-MAY2027.md).
 
-### 🏛️ The Four Pillars of Reasoning Deduction
+| Question type | Look for | First step |
+|---|---|---|
+| Dice and figures | R15, R17, R19–R26 | Draw the faces or shapes. Mark what moved, turned or stayed fixed. |
+| Series and missing numbers | R07, R12 | Check the gaps between terms, then try multiplication or letter positions. |
+| Analogy and classification | R01, R04 | Describe the link between two words. Check whether it holds for the next pair. |
+| Codes, words and symbols | R08, R09, R14, R03, R13 | List the letters or symbols and what each stands for. |
+| Statements and conclusions | R10, R16, R18 | Draw circles if they help. Use only the facts given. |
+| Clocks and calendars | R06 | Write down the start and end times or dates. |
+| Family, directions and seating | R02, R05, R11 | Sketch a family tree, a compass or a seating plan. Mark who faces which way. |
 
-| Pillar | Core Skill & Demonstration Requirement |
-|:---|:---|
-| 🧠 **1. Analytical Concepts** | Explain the underlying pattern, rule, or method; understand why the correct answer fits and why alternatives fail. |
-| 📖 **2. Vocabulary & Instructions** | Accurately decode tricky qualifiers: *only, except, neither/nor, at least, at most, definitely true vs. possible*. |
-| 🌍 **3. Background & Factual Associations** | Master real-world relationships for analogies/classifications (tools $\leftrightarrow$ workers, instruments $\leftrightarrow$ units, diseases $\leftrightarrow$ organs). |
-| ⏱ **4. PYQ Practice & Tests** | Progress from untimed analysis to timed sectionals. Analyze skipped, slow, and guessed items. |
+## How to practise
 
----
+1. Learn one pattern and draw it from memory. Watch for words like *only*, *except* and *at least*.
+2. Try 10–15 easy questions. Aim for 70% correct on your own, then try questions from past exams.
+3. Take a timed set. If you miss a question, redraw the setup and identify the clue you overlooked.
 
-### 🔍 Chapter Prerequisite & Association Map
+**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
 
-| Chapter Group | Prerequisite Skills & Knowledge Foundations |
-|:---|:---|
-| **R01 / R04:** Verbal Analogy & Classification | Word meanings, categorical features, animal/tool/unit facts; **RF1** alphabet/number fluency |
-| **R07 / R12:** Series & Missing Numbers | Operations, difference trends, ratios, prime numbers, squares/cubes, alphabet shifts |
-| **R08:** Coding-Decoding | Forward/backward letter values ($A=1 \dots Z=26$, $A \leftrightarrow Z$), symbol substitution |
-| **R09 / R14:** Word Formation & Logical Order | Word spelling, letter counts, dictionary order, and chronological event sequence |
-| **R03 / R13:** Symbols & Arithmetical Problems | Operational signs, BODMAS hierarchy, algebraic word problem translation |
-| **R02:** Blood Relationships | Family tree notation, generational levels, maternal vs. paternal, gender clues |
-| **R05:** Direction & Distance | Cardinal & intermediate directions, clockwise/anticlockwise turns, Pythagoras theorem |
-| **R06:** Day, Date & Clock | Days/months, odd-day calculation, leap years, clock hand angle formulas ($\theta = |30H - 5.5M|$) |
-| **R16:** Logical Venn Diagrams | Set theory: subsets, disjoint sets, intersections; avoiding double counting |
-| **R10:** Syllogisms & Statements | All / Some / No / Some-not Euler circles; definite truths vs. mere possibilities |
-| **R11:** Ranking & Seating Arrangements | Linear, double-row, and circular seating; facing inward/outward; left/right references |
-| **R15 / R17:** Cubes, Dice & Figure Counting | Open dice nets, opposite faces, cut-cube formulas, systematic triangle/square counting |
-| **R19–R26:** Non-Verbal Figural Chapters | Visual rotation, reflection, folding symmetry, embedded patterns, element count trends |
-| **R18:** Critical & Analytical Supplements | Assumptions, conclusions, cause & effect, course of action, data sufficiency |
-
----
-
-### 🏷️ Error Classification & Immediate Repair
-
-| Error Type | Root Cause Analysis | Mandatory Repair Action |
-|:---|:---|:---|
-| 🧠 **Concept Gap** | Did not understand the logic, pattern, or constraint tracking method. | Review lesson video/notes; solve 5 easy examples independently. |
-| 📖 **Instruction / Vocab** | Misunderstood a crucial qualifier (*at least, cannot be true*). | Note exact phrasing trap in error notebook; write meaning in own words. |
-| 🌍 **Knowledge Gap** | Understood relationship structure but lacked specific factual knowledge. | Add fact to quick-revision sheet; review at 7/21 days. |
-| ⏱ **Execution / Rushing** | Setup was sound, but made a counting slip, misread options, or rushed under timer. | Pinpoint the exact slip; retry with a short 2-minute timer. |
-
----
-
-### 📋 Standard 6-Step Study Protocol
-
-1. **Understand:** Watch video lesson + note down the core pattern/method and one worked diagram.
-2. **Setup:** Draw a clean diagram (family tree, direction compass, seating circle, Venn diagram) before solving.
-3. **Easy Gate:** Solve 10–15 easy textbook questions. **Reach $\ge$ 70% unaided** before proceeding.
-4. **PYQ Practice:** Attempt chapter PYQs independently before opening solutions; mark assisted items.
-5. **Timed Test:** Take weekly Saturday timed sectional; record net score and accuracy in error notebook.
-6. **Double Spaced Re-Solve:** Re-solve errors without notes at **Day 7** and **Day 21**.
-
-> [!NOTE]
-> **Ticking Rule:** Tick (`- [ ]` $\to$ `- [x]`) a subtopic only after you can solve its typical question forms independently without looking at hints or solutions.
-
----
-
-## RF1 — Reasoning basics: letters and numbers
+## RF1 · Letters and numbers
 
 - [x] Alphabet positions: forward and reverse
 - [x] Opposite letter pairs
@@ -79,11 +36,9 @@
 - [x] Familiar primes, squares and cubes from Maths
 - [x] Simple letter sequences and position changes
 
-> 📊 **Foundation Record:** Easy: `__/__` | 7-Day Review: `__` | 21-Day Review: `__` | Next Repair: `__`
+> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
----
-
-## RF2 — Reasoning basics: instructions and relationships
+## RF2 · Instructions and relationships
 
 - [x] Instructions: not, except, only, neither, at least and at most
 - [x] Left/right, compass directions and turns
@@ -91,11 +46,9 @@
 - [x] Comparisons: older/younger, taller/shorter and ranks
 - [x] Simple tables, diagrams and condition checking
 
-> 📊 **Foundation Record:** Easy: `__/__` | 7-Day Review: `__` | 21-Day Review: `__` | Next Repair: `__`
+> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
----
-
-## R04 — Classification (verbal)
+## R04 · Classification (verbal)
 
 - [x] Word/category classification
 - [x] Unfamiliar word meanings and category membership: animals, plants, tools, professions, materials and other course/PYQ groups
@@ -103,13 +56,11 @@
 - [x] Letter and number classification
 - [x] Similarities, differences and odd-one-out rules
 
-> 💡 **Knowledge Support:** Use the shared factual reference and relevant R01 categories. Learn only what current questions require.
+> Use the word relationships in R01 to check any facts you need.
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R01 — Analogy or Similarity (verbal)
+## R01 · Analogy or Similarity (verbal)
 
 - [x] Word and meaning-based analogies
 - [x] Letter/alphabet analogies
@@ -132,13 +83,11 @@
 - [x] Sequence, stages and life cycles; cause–effect relationships
 - [x] Relationship direction and specificity: distinguish a tool from a product, a cause from a carrier, and a part from a type
 
-> 💡 **Reference:** Use the shared factual reference above. Add relevant variations from PYQs.
+> Add examples from past exam questions as you find them.
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R07 — Series (verbal)
+## R07 · Series (verbal)
 
 - [x] Required calculation recall from Maths/RF1: operations, odd/even numbers, primes, squares and cubes
 - [x] Number-series differences, ratios, squares and cubes
@@ -146,21 +95,17 @@
 - [x] Alternating and interleaved patterns
 - [x] Missing/wrong terms and trends
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R12 — Finding the Missing Number
+## R12 · Finding the Missing Number
 
 - [x] Missing numbers in rows, columns and grids
 - [x] Number figures and grouped relations
 - [x] Arithmetic-rule consistency across examples
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R08 — Coding-Decoding
+## R08 · Coding-Decoding
 
 - [x] Letter shifts, reversal and alphabet-position codes
 - [x] Number and symbol codes
@@ -168,51 +113,41 @@
 - [x] Mixed-case letter and number matching
 - [x] Multi-step code applications
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R09 — Word Formation
+## R09 · Word Formation
 
 - [x] Word building from given letters
 - [x] Letter-frequency and repetition limits
 - [x] Valid-word and jumbling questions
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R14 — Arrangement of Words in a Logical Order (Alphabetical Order)
+## R14 · Arrangement of Words in a Logical Order (Alphabetical Order)
 
 - [x] Dictionary/alphabetical order
 - [x] First-different-letter comparison
 - [x] Logical order of events and word groups
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R03 — Symbols & Notations
+## R03 · Symbols & Notations
 
 - [x] Symbol substitution for mathematical operations
 - [x] Interchange of signs/numbers and equation checking
 - [x] Comparison symbols and inequality chains
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R13 — Arithmetical Problems
+## R13 · Arithmetical Problems
 
 - [ ] Quantities and relationships in word problems
 - [ ] Arithmetic reasoning with basic operations
 - [ ] Units, comparisons and condition-based calculations
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R02 — Blood Relationship
+## R02 · Blood Relationship
 
 - [ ] Family vocabulary from RF2: maternal/paternal relations, siblings, spouses, in-laws and generations
 - [ ] Direct relationships and generations
@@ -220,11 +155,9 @@
 - [ ] Coded and statement-based relationships
 - [ ] Gender clues and relationships that cannot be determined
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R05 — Direction & Distance Test
+## R05 · Direction & Distance Test
 
 - [ ] Compass vocabulary from RF2: cardinal/intermediate directions, clockwise/anticlockwise and quarter/half turns
 - [ ] Turns and compass directions
@@ -232,43 +165,35 @@
 - [ ] Distance travelled versus displacement
 - [ ] Shortest-distance questions
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R06 — Scheduled Day/Date/Time
+## R06 · Calendars and clocks
 
 - [ ] Days, dates, weeks and calendar basics
 - [ ] Odd days and leap-year rules
 - [ ] Clock hands and angles
 - [ ] Time gain/loss and related course/PYQ questions
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R16 — Logical Venn-Diagram
+## R16 · Logical Venn-Diagram
 
 - [ ] Separate, overlapping and subset relationships
 - [ ] Two/three-set Venn diagrams
 - [ ] Counts, intersections and avoiding double counting
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R10 — Syllogism, Statement & Conclusions
+## R10 · Syllogism, Statement & Conclusions
 
 - [ ] All, some, no and some-not statements
 - [ ] Venn/counterexample methods
 - [ ] Definite conclusions versus possibilities
 - [ ] Statement-conclusion and drawing inferences
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R11 — Ranking/Arrangement/Problem Solving
+## R11 · Ranking/Arrangement/Problem Solving
 
 - [ ] Position, ranking and total-number questions
 - [ ] Linear and parallel-row seating
@@ -277,109 +202,87 @@
 - [ ] Table-based grouping and scheduling puzzles
 - [ ] Condition consistency and elimination
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R15 — Cubes and Dices
+## R15 · Cubes and dice
 
 - [ ] Dice: adjacent and opposite faces
 - [ ] Rotations, cube nets and spatial visualisation
 - [ ] Painted cubes and cut-cube counting
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R17 — Figure Counting
+## R17 · Figure Counting
 
 - [ ] Triangles and composite triangles
 - [ ] Squares and rectangles
 - [ ] Other specified shapes in course/PYQ questions
 - [ ] Systematic counting and overlap rules
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R19 — Series (non-verbal)
+## R19 · Series (non-verbal)
 
 - [ ] Position, rotation and element-count changes
 - [ ] Alternating visual patterns
 - [ ] Figural sequences and trends
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R20 — Analogy (non-verbal)
+## R20 · Analogy (non-verbal)
 
 - [ ] Figure transformations
 - [ ] Rotation, reflection, addition and removal
 - [ ] Analogy-rule consistency
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R21 — Classification (non-verbal)
+## R21 · Classification (non-verbal)
 
 - [ ] Shape, position and element classification
 - [ ] Common visual properties and odd figures
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R22 — Mirror Image and Water Image (non-verbal)
+## R22 · Mirror Image and Water Image (non-verbal)
 
 - [ ] Mirror versus water reflections
 - [ ] Letters, numbers and asymmetric shapes
 - [ ] Reflection versus rotation
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R23 — Paper Cutting, Folding & Punching (non-verbal)
+## R23 · Paper Cutting, Folding & Punching (non-verbal)
 
 - [ ] Single and multiple folds
 - [ ] Cuts and punched holes
 - [ ] Reverse unfolding and symmetry
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R24 — Completion of Figural Pattern (non-verbal)
+## R24 · Completion of Figural Pattern (non-verbal)
 
 - [ ] Line continuity and shape matching
 - [ ] Orientation and symmetry
 - [ ] Missing portions of patterns
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R25 — Embedded Figure (non-verbal)
+## R25 · Embedded Figure (non-verbal)
 
 - [ ] Target shapes hidden within extra lines
 - [ ] Proportions and permitted orientations
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R26 — Deviation of Figure (non-verbal)
+## R26 · Find the odd figure
 
 - [ ] Visual-rule identification
 - [ ] Deviating figure and mismatch types
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
----
-
-## R18 — Miscellaneous
+## R18 · Other topics
 
 - [ ] Assumptions and arguments
 - [ ] Courses of action and cause/effect
@@ -393,6 +296,6 @@
 - [ ] Critical thinking and problem solving
 - [ ] Emotional and social intelligence
 
-> 📊 **Chapter Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ---

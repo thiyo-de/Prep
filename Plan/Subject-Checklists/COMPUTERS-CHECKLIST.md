@@ -1,38 +1,28 @@
-# 💻 Computer Knowledge & IT: Detailed Subject Checklist
+# Computers checklist
 
-[Index and completion rules](README.md) | [Master plan](../FINAL-PLAN-NOV2026-MAY2027.md)
+[Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
-> 🎯 **Tier-II Qualifying Standard & Allocation:**
-> - **Mandatory Qualifying Requirement:** Tier-II Computer Knowledge Test (15 minutes, 20 questions, 60 marks). Minimum qualifying threshold is strictly required for higher-grade posts (e.g., ASO, Inspector, Examiner).
-> - **Study Allocation:** Audio during workdays + designated 30-minute Sunday computer slot.
-> - **Practical Validation:** Alternate between closed-book MCQ testing and hands-on practical application using disposable sample files. MCQ accuracy alone does not guarantee practical operational competence.
+**Morning · 1 hour 45 minutes after GK, including breaks.** Start after Static GK. Keep typing in its usual 15-minute evening slot.
 
----
+## Where to start
 
-## 🏛️ The Three Practical Pillars of Computer Proficiency
+Open a new folder, create a sample document, save it and find it again. Practise on spare files so your study notes stay safe.
 
-| Pillar | Operational Focus | Required Mastery & Standard |
-| :--- | :--- | :--- |
-| **1. Theoretical Fundamentals** | Architecture & OS | Hardware architecture, CPU/RAM/ROM, storage units, operating system concepts, and common networking protocols. |
-| **2. Office Productivity** | Practical Applications | Hands-on shortcuts, formatting, workbook formula syntax (SUM, AVERAGE, VLOOKUP basics), and presentation decks. |
-| **3. Security & Safe Computing** | Cyber Hygiene & Threats | Threat recognition (malware, phishing, ransomware), password integrity, backup procedures, and secure browsing. |
+| Lesson | Chapter | Try it yourself |
+|---|---|---|
+| Computer parts, files and Windows | CF1, C01, C02 | Explain how memory differs from storage. Copy and rename a file. |
+| Word, Excel and PowerPoint | C03–C05 | Format a paragraph, total five numbers and make one slide. |
+| Email, networks and safety | C06–C08 | Explain what a link does, recognise a suspicious email and practise backing up a file. |
 
----
+## How to practise
 
-## 📋 Universal 6-Step Study Protocol
+1. Explain a term in your own words, then try the task without the video.
+2. Try 15 easy questions. Aim for at least 11 correct on your own before moving to harder questions from past exams.
+3. Use the section timer in the study plan for a practice test. Repeat any task you needed help with.
 
-1. **Grasp Core Concepts:** Watch/listen to topic lectures; define unfamiliar hardware, networking, or OS terminology first.
-2. **Hands-On Application:** Practice the matching task directly in Windows, Word, Excel, or PowerPoint using sample practice files.
-3. **Structured Notes:** Log shortcut tables, formula syntax, protocol ports, and common exam traps in your master notebook.
-4. **Baseline Drill (70% Benchmark):** Complete a 15-question chapter quiz. Attain **≥70% accuracy** unaided before taking advanced PYQs.
-5. **Tier-II PYQ Practice:** Solve official SSC CGL/CHSL computer questions with strict time limits.
-6. **Spaced Retrieval (7 & 21 Days):** Re-test conceptual errors and practical tasks after **7 days** and **21 days**.
+**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
 
-> 💡 **Ticking Rule:** Tick an item (`- [ ]` → `- [x]`) only after mastering the concept and completing any associated practical actions unaided.
-
----
-
-## CF1 — Computer foundations
+## CF1 · Computer basics
 
 - [ ] Computer purpose, hardware and software
 - [ ] Input, processing, output and storage
@@ -40,12 +30,11 @@
 - [ ] Keyboard, mouse and screen navigation
 - [ ] Files, folders and basic internet terms
 
-> 📊 **Theory Progress:** Easy: `__/__` | 7-Day: `__` | 21-Day: `__` | Next Repair: `__`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Quiz** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C01 — CPU, memory, storage and ports
+## C01 · CPU, memory, storage and ports
 
 - [ ] CPU and basic computer organisation
 - [ ] RAM, ROM and memory organisation
@@ -53,24 +42,22 @@
 - [ ] Storage media and backup devices
 - [ ] Common ports and connectors
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C02 — Windows and shortcuts
+## C02 · Windows and shortcuts
 
 - [ ] Windows desktop, windows and settings basics
 - [ ] File Explorer, paths and file extensions
 - [ ] Create, copy, move, rename and delete sample files/folders
 - [ ] Common keyboard shortcuts
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C03 — Word
+## C03 · Word
 
 - [ ] Word interface and document creation
 - [ ] Open, edit, save and common file formats
@@ -78,12 +65,11 @@
 - [ ] Find/replace and spelling tools
 - [ ] Tables, page layout and print settings
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C04 — Excel
+## C04 · Excel
 
 - [ ] Workbooks, worksheets, cells, rows and columns
 - [ ] Data entry, formatting and cell references
@@ -91,48 +77,44 @@
 - [ ] SUM, AVERAGE, MIN, MAX and COUNT
 - [ ] Sorting, filtering and simple charts
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C05 — PowerPoint
+## C05 · PowerPoint
 
 - [ ] Slides, layouts and themes
 - [ ] Text, images and basic objects
 - [ ] Slide arrangement and presentation views
 - [ ] Slide-show controls
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C06 — Internet, email and e-banking
+## C06 · Internet, email and e-banking
 
 - [ ] Internet, websites, URLs and browsers
 - [ ] Web searching, downloading and uploading
 - [ ] Email accounts, To/Cc/Bcc, attachments and folders
 - [ ] Basic e-banking and safe transactions
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C07 — Networks and protocols
+## C07 · Networks and protocols
 
 - [ ] Network types and basic terminology
 - [ ] Network devices and their functions
 - [ ] Common protocols and their purposes
 - [ ] Internet/network addressing basics
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
 
----
-
-## C08 — Cybersecurity and backup
+## C08 · Cybersecurity and backup
 
 - [ ] Information and network security basics
 - [ ] Viruses, worms and Trojans
@@ -141,5 +123,6 @@
 - [ ] Backup and recovery
 - [ ] Safe handling of unfamiliar links, attachments and files
 
-> 📊 **Theory Progress:** Easy: `__/__` | Timed Result: `__` | 7-Day: `__` | 21-Day: `__` | Status: `__` | Error Notebook: `p. __`
-> 🛠️ **Practical Record:** Task: `__` | Unaided Result: `__` | Next Repair: `__`
+> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+>
+> **Task** `__` · What I did alone `__` · Next step `__`
