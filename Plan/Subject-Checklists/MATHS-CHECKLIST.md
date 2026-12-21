@@ -2,84 +2,99 @@
 
 [Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
-**Evening · 2 hours 45 minutes after typing, including breaks.** Finish Maths before you move to English.
+**Monday to Saturday · 2½ hours each evening.** Start on 1 January. Finish the course on 10 July and revise from 12 to 19 July.
 
-## Where to start
+## Start with the basics
 
-Try this first. What is the value of the 4 in 347? It stands for four tens, or 40. If that feels easy, try the same exercise with a zero in the middle.
+| Dates | Chapter | Time |
+|---|---|---:|
+| 1–7 Jan | MF1 · Numbers and basic arithmetic | 6 days |
+| 8–14 Jan | MF2 · Fractions, decimals and signs | 6 days |
+| 15–21 Jan | MF3 · Tables, squares, cubes and roots | 6 days |
 
-| What to study | Find these chapters | What helps |
-|---|---|---|
-| Numbers, fractions and tables | MF1 → MF2 → MF3 | Compare numbers, practise the four operations and learn when to use brackets. |
-| Percentages, profit and discount | M08 → M09 → M10 | Find the starting amount. A discount uses the marked price. |
-| Speed, work and pipes | M15, M16, M13, M14 | Use the same units throughout. Write how much work gets done in one hour. |
-| Interest, ratios and mixtures | M11, M12, M06, M07, M05 | Mark the principal, rate and time. Use fractions and averages for mixtures. |
-| Numbers and algebra | M01–M04, M17, M18 | Check factors, powers, roots and number patterns. |
-| Shapes and angles | M19–M21 | Sketch the figure. Check whether you need length, area or volume. |
-| Tables, graphs and chance | M22–M23 | Read the labels and scale before calculating. |
-| Partnership and ages | M24 | Compare the investment and time, or write the age difference. |
+Try this first. What is the value of the 4 in 347? Four tens make 40. Now try the same exercise with 406.
 
-Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV2026-MAY2027.md) for the course order, starting with percentages on PDF Day 55 after your basics.
+## Course order · 146 study days
 
-## How to practise
+Use [PDF pages 18–32](../../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf#page=18). The numbers beside a topic are the teacher’s video numbers. Use the codes to find skills lower down this page. Sundays are for revision.
 
-1. Write down what you know and what you need to find. Explain why the method works before trying a shortcut.
-2. Try 10–15 easy questions. Aim for 70% correct on your own before moving to past SSC and Railway exam questions.
-3. Try a timed set. Check the first step that went wrong, especially signs, units and which amount you used. Redo the whole question.
+| Topic and videos | Checklist | Study days |
+|---|---|---:|
+| Percentage 1–12 | M08 | 6 |
+| Profit and Loss 1–17, including discount practice | M09, M10 | 7 |
+| Simplification 1–5 | M03 | 2 |
+| Time, Speed and Distance 1–20 | M15 | 9 |
+| Boats and Streams 1–4 | M16 | 2 |
+| Time and Work 1–18 | M13 | 6 |
+| Pipes and Cisterns 1–5 | M14 | 3 |
+| Simple Interest 1–8 | M11 | 4 |
+| Compound Interest 1–11 | M12 | 4 |
+| Number System 1–12 | M01 | 6 |
+| Instalments 1–5 | M12 | 2 |
+| Ratio 1–11 | M06 | 5 |
+| Mixture 1–4 and Alligation 1–3 | M07 | 4 |
+| Average 1–10 | M05 | 4 more |
+| LCM and HCF 1–7 | M02 | 3 |
+| Partnership 1–3 and Ages 1–2 | M24 | 2 |
+| Race 1–7 | M15 | 3 |
+| Data Interpretation 1–5 | M22 | 2 |
+| Mensuration 1–40 | M21 | 10 |
+| Statistics 1–7 | M23 | 2 |
+| Probability 1–6 | M23 | 2 |
+| Algebra 1–31 | M18 | 11 |
+| Trigonometry 1–20 | M19 | 10 |
+| Geometry 1–40 | M20 | 20 |
+| Speed Maths 1–50+ · Quant Blitz | MF3 | 17 |
 
-**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
+**Shared lesson** · PDF Day 114 includes Alligation 3 and Average 1. Start Average that day, then use four more days. This gives Average five sessions without counting the first one twice.
+
+**Extra basics** · Practise indices and surds (M04) with Algebra. Cover sequences (M17) with number patterns. The PDF gives no separate video numbers for these or Discount. For speed practice, include divisibility, remainders, digit sums, last digits and eliminating options.
+
+Learn the standard method first. Try easy sums and past exam questions independently. Use Sunday to test that week’s chapters and correct mistakes.
+
+**Tick each skill when you can do it without help.**
 
 ## MF1 · Numbers and basic sums
 
-- [x] Digits, place value, face value and zero
-- [x] Whole-number comparison, ordering and number line
-- [x] Addition and subtraction with carrying/borrowing
-- [x] Multiplication and long division
-- [x] Quotient, remainder and operation symbols
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+- [ ] Digits, place value, face value and zero
+- [ ] Whole-number comparison, ordering and number line
+- [ ] Addition and subtraction with carrying/borrowing
+- [ ] Multiplication and long division
+- [ ] Quotient, remainder and operation symbols
 
 ## MF2 · Fractions, decimals and signs
 
-- [x] Positive/negative numbers and sign rules
-- [x] Odd/even numbers, factors and multiples
-- [x] Numerator, denominator and fraction types
-- [x] Equivalent fractions, reduction and comparison
-- [x] Addition, subtraction, multiplication and division of fractions
-- [x] Decimal place value, comparison and four operations
-- [x] Fraction-decimal conversion
-- [x] Brackets, operation order and BODMAS
-- [x] Length, mass and time units and conversions
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+- [ ] Positive/negative numbers and sign rules
+- [ ] Odd/even numbers, factors and multiples
+- [ ] Numerator, denominator and fraction types
+- [ ] Equivalent fractions, reduction and comparison
+- [ ] Addition, subtraction, multiplication and division of fractions
+- [ ] Decimal place value, comparison and four operations
+- [ ] Fraction-decimal conversion
+- [ ] Brackets, operation order and BODMAS
+- [ ] Length, mass and time units and conversions
 
 ## MF3 · Tables, squares, cubes and roots
 
 - [ ] Multiplication tables up to 20
 - [ ] Squares up to 30
 - [ ] Cubes up to 15
-- [x] Powers and repeated multiplication
-- [x] Square roots, cube roots and exact-root recognition
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+- [ ] Powers and repeated multiplication
+- [ ] Square roots, cube roots and exact-root recognition
 
 ## M01 · Number System
 
-- [x] Natural, whole, integer, rational and irrational numbers
-- [x] Prime/composite numbers and co-primes
-- [x] Prime factorisation and divisibility rules
-- [x] Unit digits and repeating cycles
-- [x] Remainders and number of factors
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Natural, whole, integer, rational and irrational numbers
+- [ ] Prime/composite numbers and co-primes
+- [ ] Prime factorisation and divisibility rules
+- [ ] Unit digits and repeating cycles
+- [ ] Remainders and number of factors
 
 ## M02 · LCM and HCF
 
 - [ ] HCF and LCM: meaning and prime-factor methods
 - [ ] Division method and HCF-LCM relationships
 - [ ] Grouping, equal distribution and repeating-event problems
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M03 · Simplification
 
@@ -89,16 +104,12 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Rounding, estimation and approximation
 - [ ] Exact-answer versus approximate-answer questions
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M04 · Power, Indices and Surds
 
 - [ ] Laws of indices: positive, zero, negative and fractional powers
 - [ ] Surds and their simplification
 - [ ] Operations on surds
 - [ ] Simple denominator rationalisation
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M05 · Average
 
@@ -107,16 +118,12 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Addition/removal/replacement of observations
 - [ ] Weighted averages
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M06 · Ratio and Proportion
 
 - [ ] Ratio meaning, simplification and comparison
 - [ ] Division in a ratio and combined ratios
 - [ ] Proportion and continued proportion
 - [ ] Direct and inverse proportion
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M08 · Percentage
 
@@ -126,16 +133,12 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Successive changes
 - [ ] Population, expenditure and other chapter applications
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M07 · Alligation or Mixture
 
 - [ ] Mixture quantities and concentration
 - [ ] Weighted-average method
 - [ ] Alligation rule and its conditions
 - [ ] Replacement and repeated mixing
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M09 · Profit and Loss
 
@@ -144,23 +147,17 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Combined transactions and successive selling
 - [ ] False-weight applications in relevant PYQs
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M10 · Discount
 
 - [ ] Marked price, selling price and discount
 - [ ] Single and successive discounts
 - [ ] Discount combined with profit/loss
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M11 · Simple Interest
 
 - [ ] Principal, rate, time, interest and amount
 - [ ] Simple-interest formula and unit conversion
 - [ ] Missing principal/rate/time and comparison questions
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M12 · Compound Interest
 
@@ -170,8 +167,6 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Simple-interest/compound-interest comparisons
 - [ ] Instalments and payment timelines
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M13 · Time and Work
 
 - [ ] Work, time, rate and efficiency
@@ -180,15 +175,11 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Men-days-hours applications
 - [ ] Work-based wage sharing
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M14 · Pipe and Cistern
 
 - [ ] Inlets, outlets and positive/negative rates
 - [ ] Combined filling/emptying
 - [ ] Leaks and changing pipe schedules
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M15 · Time and Distance
 
@@ -198,15 +189,11 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Trains crossing people, platforms and other trains
 - [ ] Races and head starts
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M16 · Boat and Stream
 
 - [ ] Still-water and stream speeds
 - [ ] Upstream/downstream speed relationships
 - [ ] Journey time, distance and return trips
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M17 · Sequence and Series
 
@@ -214,8 +201,6 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Basic arithmetic progression: terms and sums
 - [ ] Basic geometric progression: terms and sums
 - [ ] Course/PYQ applications; no advanced infinite-series course
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M18 · Algebra
 
@@ -226,8 +211,6 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Linear equations and relevant simple quadratic equations
 - [ ] Coordinates and graphs of linear equations
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M20 · Geometry
 
 - [ ] Points, lines, angles and parallel-line rules
@@ -237,8 +220,6 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Quadrilaterals and polygon properties
 - [ ] Circles, chords, arcs and angles subtended by chords
 - [ ] Tangents and common tangents to circles
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M21 · Mensuration
 
@@ -251,8 +232,6 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Regular right pyramid with triangular/square base
 - [ ] Combined-solid applications in relevant PYQs
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M19 · Trigonometry
 
 - [ ] Right-triangle sides and trigonometric ratios
@@ -261,16 +240,12 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Basic identities and complementary angles
 - [ ] Heights and distances with diagrams
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M22 · Statistics & Data Interpretation
 
 - [ ] Tables, axes, scales, totals and units
 - [ ] Bar, line and pie charts
 - [ ] Frequency tables, histograms and frequency polygons
 - [ ] Chart-based ratios, percentages, averages and comparisons
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## M23 · Statistics & Probability
 
@@ -280,14 +255,8 @@ Use this table to find the right code. Follow the [study plan](../FINAL-PLAN-NOV
 - [ ] Outcomes, sample space and equally likely cases
 - [ ] Simple probability and complementary events
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## M24 · Other topics
 
 - [ ] Partnership: capital, time and profit sharing
 - [ ] Ages: present/past/future relationships and equations
 - [ ] Additional relevant course/PYQ question types, recorded here as encountered
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
----

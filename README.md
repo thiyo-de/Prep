@@ -1,28 +1,49 @@
-# My 2027 study plan
+# My 200-day study plan
 
-**SSC CGL · RRB NTPC Graduate**
+**SSC CGL and RRB NTPC Graduate** · 1 January – 19 July 2027
 
-[Open the full plan](Plan/FINAL-PLAN-NOV2026-MAY2027.md) · [Start Day 1](Plan/DAILY-FOUNDATION-DRILLS.md) · [Check my progress](Plan/Subject-Checklists/README.md)
+[Full plan and deadlines](Plan/FINAL-PLAN-NOV2026-MAY2027.md) · [Day 1 exercises](Plan/DAILY-FOUNDATION-DRILLS.md) · [Topic checklists](Plan/Subject-Checklists/README.md)
 
-## My first two subjects
+## Monday to Saturday
 
-| When | First 15 minutes | Main subject |
-|---|---|---|
-| Morning · 2 hours | Read one short GK topic | **[Reasoning](Plan/Subject-Checklists/REASONING-CHECKLIST.md)** · 1 hr 45 min |
-| Evening · 3 hours | Practise typing | **[Maths](Plan/Subject-Checklists/MATHS-CHECKLIST.md)** · 2 hr 45 min |
+| When | What to study | Time |
+|---|---|---:|
+| Morning | [Reasoning](Plan/Subject-Checklists/REASONING-CHECKLIST.md) → [General Awareness → Static GK](Plan/Subject-Checklists/GK-GA-CHECKLIST.md) → Revision | 2 hours |
+| Evening | [Maths](Plan/Subject-Checklists/MATHS-CHECKLIST.md) → Revision | 2½ hours |
+| Evening | Skill practice from the table below | 30 min |
 
-The five hours include breaks. Keep 8 am to 7 pm free for work.
+**Day 1 · Friday, 1 January** — Start with alphabet positions, place value and the home row on your keyboard. Spend the first three weeks on Maths basics before you start percentages.
 
-**Start here** · [Vitamin groups and alphabet positions](Plan/DAILY-FOUNDATION-DRILLS.md) in the morning. [Home-row keys](Plan/Subject-Checklists/TYPING-CHECKLIST.md) and place value in the evening.
+## What to do in the last 30 minutes
 
-**On Sundays**, review the same two subjects and keep both short habits. The extra three hours are optional.
+| Day | 1 Jan – 28 Feb | 1 Mar – 30 May | 31 May – 19 Jul |
+|---|---|---|---|
+| Monday | Typing | Computers | Missed topics |
+| Tuesday | English grammar | English grammar | English grammar |
+| Wednesday | Typing | Computers | Computer questions |
+| Thursday | English past questions | English past questions | English past questions + reading |
+| Friday | Typing | Typing | Typing |
+| Saturday | Vocabulary and reading | Vocabulary and reading | Weak topics |
+| Sunday | English revision | English revision | English revision |
 
-## What comes next?
+[English](Plan/Subject-Checklists/ENGLISH-CHECKLIST.md) · [Typing](Plan/Subject-Checklists/TYPING-CHECKLIST.md) · [Computers](Plan/Subject-Checklists/COMPUTERS-CHECKLIST.md)
 
-- **Morning** · Reasoning → General Awareness → Static GK → Computers → Revision
-- **Evening** · Maths → English → Revision
+**English** · Start with English Fundamentals, Video 1. From 31 May, use a short passage for Thursday’s reading and vocabulary practice.
 
-Keep both 15-minute habits as you move through the subjects. Finish each subject before starting the next one in that session. If you finish Reasoning first, start General Awareness the next morning and carry on with Maths that evening.
+**Sunday** · Revise the week’s work, take a test and correct mistakes. Keep the extra three hours optional.
+
+## Dates to remember
+
+| Finish by | Goal |
+|---|---|
+| 21 Jan | Maths basics |
+| 28 Feb | Typing basics |
+| 4 Mar | Reasoning |
+| 30 May | Computer basics |
+| 3 Jun | General Awareness |
+| 8 Jul | Static GK |
+| 10 Jul | Maths, including speed practice |
+| 19 Jul | English, remaining gaps and final revision |
 
 ## Quick links
 
@@ -36,8 +57,8 @@ Keep both 15-minute habits as you move through the subjects. Finish each subject
 
 | Exam | Stages | Jobs to explore |
 |---|---|---|
-| SSC CGL · first choice | Tier I and Tier II Paper I | Assistant Section Officer (CSS, MEA, Railways), Income Tax Inspector, Auditor, Accountant, Tax Assistant |
-| RRB NTPC Graduate | CBT 1 and CBT 2 | Chief Commercial cum Ticket Supervisor, Goods Train Manager, Junior Accounts Assistant |
+| SSC CGL · first choice | Tier I and Tier II Paper I | Assistant Section Officer (CSS, MEA, Railways), Income Tax Inspector, Assistant Enforcement Officer, Central Excise Inspector, Auditor, Accountant, Tax Assistant |
+| RRB NTPC Graduate | CBT 1 and CBT 2 | Chief Commercial cum Ticket Supervisor, Goods Train Manager, Junior Accounts Assistant, Senior Clerk cum Typist |
 | SSC CHSL · backup | Tier I | Use shared questions for extra practice. No separate time needed. |
 
 ## Notes and templates

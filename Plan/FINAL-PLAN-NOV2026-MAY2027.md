@@ -1,159 +1,102 @@
-# 2027 study plan
+# 200 days for SSC CGL and RRB NTPC Graduate
 
-**SSC CGL and RRB NTPC Graduate** · Up to 2 hours in the morning and 3 hours in the evening, including breaks.
+**1 January – 19 July 2027** · 171 learning days and 29 Sundays
 
-[First week](DAILY-FOUNDATION-DRILLS.md) · [Subject checklists](Subject-Checklists/README.md) · [Study materials](STUDY-RESOURCES.md) · [Teacher’s PDF](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf)
+[Day 1 exercises](DAILY-FOUNDATION-DRILLS.md) · [Subject checklists](Subject-Checklists/README.md) · [Study materials](STUDY-RESOURCES.md) · [Teacher’s PDF](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf)
 
-## Day 1
+## Monday to Saturday
 
-Suggested start · Friday, 1 January 2027. If you start later, follow the same steps.
+| When | Subject | Time |
+|---|---|---:|
+| Morning | Reasoning → General Awareness → Static GK → Revision | 2 hours |
+| Evening | Maths → Revision | 2½ hours |
+| Evening | One skill from the weekly table below | 30 min |
 
-| When | Time | What to do |
-|---|---:|---|
-| Morning | 15 min | **General knowledge (GK)** · Learn the two groups of vitamins. Use [English, p. 58](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=58) or [Tamil, p. 59](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=59). |
-| Morning | 1 hr 45 min | **Reasoning** · Write A to Z. Number the letters from 1 to 26. Try a few letter patterns. |
-| Evening | 15 min | **Typing** · Find F and J by touch. Practise the middle row of keys slowly. |
-| Evening | 2 hr 45 min | **Maths** · Learn hundreds, tens and ones. Compare numbers, then practise addition and subtraction. |
+**Start on Friday, 1 January.** Practise letter positions in the morning, place value in the evening and home-row typing last. Keep 8 am to 7 pm free for work. Take breaks within your five hours.
 
-[Try the first exercises and check your answers](DAILY-FOUNDATION-DRILLS.md). Stop early if you’re tired. Leave work and lunch free from 8 am to 7 pm.
+## The 30-minute evening session
 
-## How to use your five hours
-
-The first 15 minutes stay the same when your main subjects change. On your first day, use the review time for an easy example.
-
-| Step | Morning | Evening |
-|---|---:|---:|
-| Start with a daily habit | 15 min of GK | 15 min of typing |
-| Recall yesterday’s lesson | 10 min | 15 min |
-| Learn one idea from a video or your notes | 40 min | 55 min |
-| Take a break | 10 min | 15 min |
-| Try questions on your own | 35 min | 60 min |
-| Fix mistakes and mark where you stopped | 10 min | 20 min |
-| **Total** | **2 hours** | **3 hours** |
-
-**On a busy day**, do one example, save your place and stop. Pick up there next time. There’s no need to double tomorrow’s work.
-
-**On Sunday**, revisit one GK topic and practise difficult keys. Use the rest of each session to test what you learnt that week in the same two subjects. Check your mistakes, then stop. The extra three hours are optional.
-
-## When to move to the next subject
-
-- **Morning** · Reasoning → General Awareness → Static GK → Computers → Revision
-- **Evening** · Maths → English → Revision
-
-If you finish Reasoning first, start General Awareness the next morning. Keep studying Maths in the evening until you finish it.
-
-### Am I ready to move on?
-
-1. **Have I covered every chapter?** Check the [subject list](Subject-Checklists/README.md). Include questions from past exams. The short daily GK reading is only a start.
-2. **Can I answer without help?** Try a test with questions from different chapters in that subject. Aim for at least 7 correct out of 10, counting skipped questions in the total.
-3. **Can I explain my mistakes?** Go back to weak topics and try fresh questions. When you can explain the method and solve them yourself, start the next subject the following day.
-
-Try missed questions again after 7 and 21 days. If you’ve moved on, save them for that subject’s next revision session.
-
-## How to use your teacher’s PDF
-
-Use the day numbers below to find lessons. For example, **Maths begins on PDF Day 55**. You can start those videos as soon as you finish the Maths basics. You don’t have to wait 55 days or finish the course in 200 days.
-
-Follow only the column for the subject you’re studying. Codes like RF1 and MF1 help you find the same topic in your checklist. PYQs are questions from past exams.
-
-## Morning subjects
-
-### 1. Reasoning
-
-[Reasoning checklist](Subject-Checklists/REASONING-CHECKLIST.md) · PDF pages 13–18
-
-| PDF | Topic |
-|---|---|
-| Start here | RF1 · Letters and number patterns. RF2 · Directions, comparisons and family relationships. |
-| Days 1–7 | Dice 1–7 and matrix, number series, missing numbers, number analogy and classification |
-| Days 8–15 | Coded equations, alphabet and letter series, pair formation, dictionary order, word formation, jumbling, logical sequence and coding-decoding |
-| Days 16–21 | Inequality, statements and conclusions, cause and effect, course of action, arguments, assertion and reason, decision making and analytical PYQs |
-| Days 22–29 | Calendars, ranking, address matching and clocks |
-| Days 30–37 | Venn diagrams, syllogisms and blood relations |
-| Days 38–42 | Mirror images, paper folding and cutting, figure completion, grouping, formation, dot situations, series, analogy, classification, embedded figures and counting |
-| Days 43–54 | Direction and distance, seating arrangements and puzzles |
-| Finish | Check RF1–RF2 and R01–R26 for gaps, including arithmetical reasoning, data sufficiency, maps and graphs. Take a mixed reasoning test. |
-
-### 2. General Awareness
-
-[GK checklist](Subject-Checklists/GK-GA-CHECKLIST.md) · PDF pages 13–33
-
-Study one area at a time. Use your first 15 minutes to review the same topic when General Awareness or Static GK is your main subject.
-
-| PDF | Topic and course videos |
-|---|---|
-| Start here | GF1 maps and timelines, GF2 everyday government, economy and science terms |
-| Days 1–25 | Indian polity 1–29 |
-| Days 26–55 | History 1–38 |
-| Days 56–98 | Geography 1–20, then Indian geography 1–23 |
-| Days 99–111 | Economics 1–13 |
-| Days 112–183 | Physics 1–90. Check the playlist for Physics 41, which the PDF skips. |
-| Days 184–200 | Chemistry 1–68 |
-| Page 33 | Biology 100+ videos. Use G11 to check coverage of life science, environment and agriculture. |
-| Finish | Cover remaining science and technology topics and current affairs. Review national and international events through the current month. Test these topics before switching. |
-
-### 3. Static GK
-
-Static GK covers facts that rarely change. Follow videos 1–89 on PDF days 1–89. Use the [GK checklist](Subject-Checklists/GK-GA-CHECKLIST.md) to find gaps in art, culture, books, awards, important days, organisations, sports, transport and abbreviations. Cover the options and try to answer from memory.
-
-### 4. Computers
-
-Open the [Computers checklist](Subject-Checklists/COMPUTERS-CHECKLIST.md) for G12. Find the course details on PDF pages 9 and 33. Start with hardware, software and files, then operating systems, office applications, internet, networking and security. Finish with practical exercises and a timed computer quiz.
-
-## Evening subjects
-
-### 1. Maths
-
-[Maths checklist](Subject-Checklists/MATHS-CHECKLIST.md) · PDF pages 18–32
-
-| PDF | Topic |
-|---|---|
-| Start here | MF1 · Place value, comparing numbers, adding, subtracting, multiplying and dividing. |
-| Next | MF2 · Signs, order of operations, factors, multiples, fractions, decimals and units. |
-| Then | MF3 · Tables, squares, cubes and roots. |
-| Days 55–69 | Percentage 1–12, profit and loss 1–17, simplification 1–5. Include discounts. |
-| Days 70–89 | Time, speed and distance, boats and streams, time and work, pipes and cisterns |
-| Days 90–105 | Simple and compound interest, number system and instalments |
-| Days 106–123 | Ratio, mixtures, mixing two quantities (alligation), averages, lowest common multiple (LCM) and highest common factor (HCF), partnership and ages |
-| Days 124–142 | Races, data interpretation, areas and volumes (mensuration), statistics and probability |
-| Days 143–163 | Algebra and trigonometry. Review indices and surds before algebra if needed. |
-| Days 164–183 | Geometry 1–40 |
-| Days 184–200 | Speed Math 1–50+ from Quant Blitz. Check each shortcut against the standard method. |
-| Finish | Check MF1–MF3 and M01–M24, including sequences and series. Test arithmetic and advanced maths together. |
-
-### 2. English
-
-[English checklist](Subject-Checklists/ENGLISH-CHECKLIST.md) · PDF pages 22–29 and 33
-
-| PDF | Topic |
-|---|---|
-| Start here | EF1 sentence structure and parts of speech, EF2 nouns and modifiers, EF3 verbs, tenses and agreement |
-| Days 91–111 | Fundamentals, verbs, tenses, conjunctions, nouns and the corresponding practice sets |
-| Days 112–126 | Pronouns, active and passive voice, narration and prepositions |
-| Days 127–138 | Fixed prepositions, question tags, articles, adjectives and adverbs. Check the playlist for Adverb 3, which the PDF skips. |
-| Days 139–166 | English DNA 1–52, sentence arrangement (PQRS) 1–20 and Top 500 Vocabulary 1–12 |
-| Page 33 and checklist | Remaining DNA and vocabulary PYQs. Check E01–E13 for error detection, sentence improvement, blanks, synonyms, antonyms, one-word substitutions, idioms, spelling, cloze tests and comprehension. |
-
-## A quick record of each session
-
-Write one line in your notebook. Keep a separate line for the morning and evening.
-
-| Subject | Where I stopped | Score | What to try next |
+| Day | Days 1–59 · 1 Jan – 28 Feb | Days 60–150 · 1 Mar – 30 May | Days 151–200 · 31 May – 19 Jul |
 |---|---|---|---|
-| Reasoning | RF1 · Alphabet positions | 8 out of 10 | Count backwards from Z without a chart. |
-| Maths | MF1 · Place value | 7 out of 10 | Try five numbers with a zero in the middle. |
+| Monday | Typing | Computers | Missed topics |
+| Tuesday | English grammar | English grammar | English grammar |
+| Wednesday | Typing | Computers | Computer questions |
+| Thursday | English past questions | English past questions | English past questions + reading |
+| Friday | Typing | Typing | Typing |
+| Saturday | Vocabulary and reading | Vocabulary and reading | Weak topics |
+| Sunday | English revision | English revision | English revision |
 
-These are examples. For GK, save the page and two facts. For typing, note the keys you missed. Aim for 35–40 words per minute in English over time, starting with accuracy.
+Sunday’s 30 minutes are the English review included in the five hours below.
 
-## Revision and practice tests
+- **[English](Subject-Checklists/ENGLISH-CHECKLIST.md)** · 78 sessions. Start with English Fundamentals, Video 1. Learn one rule on Tuesday and apply it to past SSC questions on Thursday. From 31 May, include a short passage and vocabulary in Thursday’s session.
+- **[Typing](Subject-Checklists/TYPING-CHECKLIST.md)** · 45 sessions. Build accuracy first. Aim for 30–35 words per minute by 28 February, then 35–40 with at least 95% accuracy. These are personal goals.
+- **[Computers](Subject-Checklists/COMPUTERS-CHECKLIST.md)** · 26 lessons by 30 May, then 7 question sessions. Try the tasks on a computer.
+- **Gaps** · 15 sessions. Monday is for a topic you haven’t covered. Saturday is for a topic you’ve tried but still find difficult.
 
-When you finish one list, use that time to revise a subject you’ve already studied. Start with the one where you make the most mistakes.
+## Sundays
 
-- **SSC practice** · Try Reasoning and Maths one day, then General Awareness and English another day.
-- **Railway practice** · Try Reasoning and Maths one day, then General Awareness the next.
-- **After each test** · Write down your score, one mistake and what to practise next. Keep each section’s score separate. Splitting a test across days won’t show how well you manage time in a full exam.
+| What to do | Time |
+|---|---:|
+| Review the morning subject | 1½ hours |
+| Review Maths | 2 hours |
+| Review English | 30 min |
+| Test yourself and correct mistakes | 1 hour |
 
-Once a month, check exam dates and compare the time left with the chapters you still need to cover. Pay special attention to English and General Awareness because they start later. The teacher’s estimate of 915 hours covers videos alone.
+The extra three hours are optional. On a full mock Sunday, use the regular five hours for the paper, corrections and any review that fits. Leave the workday and lunch free throughout the week.
+
+## Subject deadlines
+
+These dates include Sundays, but the study-day counts exclude them. Use your teacher’s video numbers to find the lessons. PDF day numbers refer to the teacher’s order.
+
+### Morning · 2 hours
+
+| Subject | Study days | Dates |
+|---|---:|---|
+| [Reasoning](Subject-Checklists/REASONING-CHECKLIST.md) | 54 | 1 Jan – 4 Mar |
+| [General Awareness](Subject-Checklists/GK-GA-CHECKLIST.md) | 78 | 5 Mar – 3 Jun |
+| [Static GK](Subject-Checklists/GK-GA-CHECKLIST.md) | 30 | 4 Jun – 8 Jul |
+| Revision and timed tests | 9 | 9–19 Jul |
+
+Finish one subject before moving to the next. For Reasoning, aim for one to three study days per topic. Split longer lessons, such as seating arrangements, into smaller parts. Use the GK checklist to choose essential topics from the longer science courses.
+
+### Evening · 2½ hours
+
+| Maths stage | Study days | Dates |
+|---|---:|---|
+| Beginner lessons · MF1–MF3 | 18 | 1–21 Jan |
+| Arithmetic and data interpretation | 74 | 22 Jan – 17 Apr |
+| Mensuration | 10 | 19–29 Apr |
+| Statistics and probability | 4 | 30 Apr – 4 May |
+| Algebra | 11 | 5–17 May |
+| Trigonometry | 10 | 18–28 May |
+| Geometry | 20 | 29 May – 21 Jun |
+| Speed Maths | 17 | 22 Jun – 10 Jul |
+| Revision and timed tests | 7 | 12–19 Jul |
+
+The [Maths checklist](Subject-Checklists/MATHS-CHECKLIST.md) gives the videos and time for every chapter. After the basics, follow PDF days 55–200 in order. The 146 study days allow extra time for larger chapters such as Geometry. Include mental sums in Maths practice.
+
+## How to stay on track
+
+1. Open the current subject checklist. Pick the next unfinished topic in the course order.
+2. Learn the idea, try a worked example, then solve fresh questions without help. Include questions from past SSC and Railway exams.
+3. Tick the topic when you can do it on your own. If you finish early, move on in the same subject. If you get stuck, save that question for Sunday.
+4. If you miss a session, resume at the same point. Use a shorter example or your notes for familiar material. Keep the next deadline in view and leave unfinished skills unticked.
+
+**What fits in 200 days?** The teacher estimates 915 hours of video on page 10. The 171 learning days give you 855 hours for lessons, practice, skills and breaks combined. Choose the clips that explain what you cannot yet do. Use the first Sunday of each month to check for gaps in English and General Awareness. The plan aims for topic coverage and independent practice.
+
+## Sunday tests
+
+| Month | Focus |
+|---|---|
+| January | Short tests on the basics |
+| February | Chapter tests and past questions |
+| March | Timed tests on one subject |
+| April | SSC and Railway exam sections |
+| May | Mixed sets and a first full practice paper |
+| June | Alternate full SSC and Railway mocks |
+| July | Redo weak sections and review mistakes. Keep the last Sunday light. |
+
+After a test, retry wrong, guessed and skipped questions. Check whether the difficulty was the concept, the wording or the time limit.
 
 ## Exam timings for practice
 

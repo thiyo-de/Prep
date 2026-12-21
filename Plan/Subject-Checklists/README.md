@@ -1,43 +1,32 @@
 # Subject checklists
 
-[Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [Daily practice](../DAILY-FOUNDATION-DRILLS.md) · [Study materials](../STUDY-RESOURCES.md)
+[Study plan and deadlines](../FINAL-PLAN-NOV2026-MAY2027.md) · [Day 1](../DAILY-FOUNDATION-DRILLS.md) · [Study materials](../STUDY-RESOURCES.md)
 
-Start with **Reasoning in the morning** and **Maths in the evening**. Open the checklist for today’s subject and find the first skill you still need to practise.
+## Morning · 2 hours
 
-| Subject | When to use it | First topic |
+| Subject | Start with | Finish by |
 |---|---|---|
-| [Reasoning](REASONING-CHECKLIST.md) | First morning subject | RF1 · Letters and numbers |
-| [Maths](MATHS-CHECKLIST.md) | First evening subject | MF1 · Numbers and basic sums |
-| [General Awareness and Static GK](GK-GA-CHECKLIST.md) | 15 minutes each morning, then full lessons after Reasoning | One short reading now. Start with maps and timelines for full lessons. |
-| [Typing](TYPING-CHECKLIST.md) | 15 minutes each evening | TF1 · Find the keys by touch |
-| [English](ENGLISH-CHECKLIST.md) | After Maths | EF1 · Words and sentences |
-| [Computers](COMPUTERS-CHECKLIST.md) | After Static GK | CF1 · Parts of a computer |
+| [Reasoning](REASONING-CHECKLIST.md) | RF1 · Letters and numbers | 4 March |
+| [General Awareness](GK-GA-CHECKLIST.md) | GF1 and GF2 · Maps and basic terms | 3 June |
+| [Static GK](GK-GA-CHECKLIST.md) | Static GK 1 and the related topics | 8 July |
 
-### How to find a chapter
+## Evening · 2½ hours of Maths
 
-Use the [study plan](../FINAL-PLAN-NOV2026-MAY2027.md) for lesson order. The codes are labels you can search for. For example, after RF1 and RF2, look for **R15** to find Dice. After MF1, MF2 and MF3, look for **M08** to find Percentages.
+[Start with numbers and sums](MATHS-CHECKLIST.md). Finish the three beginner sections by 21 January. Start percentages next. Finish Speed Maths by 10 July.
 
-Already ticked a topic? Try one new question first. If you get stuck, review that step before moving on.
+## Evening · 30 minutes for one skill
 
-## When to tick a box
-
-1. Close your notes and explain the idea in your own words.
-2. Solve a fresh question or do the task without help.
-3. Tick the skill once you can do both. Write down any mistakes to try again.
-
-For a test, count correct, wrong and skipped answers. Mark any question where you needed help. Keep the score and your next practice date here. Write longer explanations in your notebook.
-
-## What your score means
-
-Count the answers you got right on your own. Divide by the total number of questions and multiply by 100. The colours below are personal study goals.
-
-| Result | Next step |
+| Skill | When to practise |
 |---|---|
-| **Red** · Below 70% or the same mistake keeps coming back | Spend the next two practice sessions on the problem. Try again in 7 days. |
-| **Amber** · 70% to under 80% | Try 10 past questions on this topic. Check again in 10 days. |
-| **Review due** · 80% or more, with one or both reviews left | Retry missed questions without help after 7 and 21 days. |
-| **Green** · 80% or more and both reviews went well | Include the topic in a mixed set every 3 weeks. |
+| [Typing](TYPING-CHECKLIST.md) | Monday, Wednesday and Friday through February. Fridays from March. |
+| [English](ENGLISH-CHECKLIST.md) | Tuesday for grammar, Thursday for past SSC questions and Saturday for vocabulary and reading. From 31 May, move reading and vocabulary to Thursday. Revise on Sunday. |
+| [Computers](COMPUTERS-CHECKLIST.md) | Monday and Wednesday from 1 March to 30 May. Practice questions on Wednesdays after that. |
+| Missed or weak topics | From 31 May, use Mondays for missed topics and Saturdays for weak ones. |
 
-For example, 8 out of 10 gives you 80%. Mark it **Review due**. Move to **Green** after both reviews. If you’ve finished that subject, save outstanding reviews for its next revision session.
+## How to use a checklist
 
-[Exam timings and official notices](../FINAL-PLAN-NOV2026-MAY2027.md) cover SSC CGL and RRB NTPC Graduate. CHSL questions are optional extra practice.
+1. Follow the course table at the top. Search for its chapter code below, such as **R15** for Dice or **M08** for Percentage.
+2. Try a fresh question or task without help. Tick the skill once you can do it and explain how.
+3. On Sunday, test what you studied. If something is still difficult, leave it unticked and try it again during revision.
+
+Video numbers help you find a lesson. You only need to tick the topic boxes.

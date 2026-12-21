@@ -6,12 +6,13 @@ Use your teacher’s course, one set of past questions per subject and one place
 
 ## What to open first
 
-- **Morning** · Read one topic from the [Food PDF](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=58) or the [Food and Nutrition notes](../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md). After 15 minutes, start Reasoning.
-- **Evening** · Use the [typing checklist](Subject-Checklists/TYPING-CHECKLIST.md) for 15 minutes. Then start Maths.
+1. Start with [Day 1 exercises](DAILY-FOUNDATION-DRILLS.md) for letters, place value and typing.
+2. Follow the [study plan](FINAL-PLAN-NOV2026-MAY2027.md) for subject deadlines and your 30-minute evening skill.
+3. Use the tables in each checklist to find a course video. Tick a skill when you can do it on your own.
 
 ## Find a lesson in the course
 
-Open the [teacher’s timetable](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf) and look for your subject. Save the video number and where you stopped. Keep separate bookmarks for morning and evening. The numbers below are PDF pages. Work at your own pace.
+Open the [teacher’s timetable](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf) and look for your subject. Save the video number and where you stopped. The numbers below are PDF pages. The PDF gives video ranges for each topic. Choose the lessons you need most and keep time for questions.
 
 | Subject | Start with | PDF pages |
 |---|---|---|
@@ -21,6 +22,8 @@ Open the [teacher’s timetable](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pd
 | [Computers](Subject-Checklists/COMPUTERS-CHECKLIST.md) | Hardware, software and files | 9 and 33 |
 | [Maths](Subject-Checklists/MATHS-CHECKLIST.md) | Basic arithmetic, fractions and tables, then percentages | 18–32 |
 | [English](Subject-Checklists/ENGLISH-CHECKLIST.md) | Sentences, parts of speech and verbs | 22–29 and 33 |
+
+The PDF lists Biology, more English, computer knowledge and full tests on page 33 after Day 200. Our plan brings them into the 200 days. Use the [biology notes](../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md) and [English foundations](../Notes/English/01-EF1-English-Basics-Sentences-and-Parts-of-Speech.md) to cover familiar ideas faster.
 
 ## Choose practice questions
 
@@ -39,4 +42,4 @@ Open the [teacher’s timetable](../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pd
 | I keep making the same mistake. | Write down why. Use the next two practice sessions to work on it. |
 | My video numbers are different. | Match the topic title and save the number shown in your course. |
 
-On Sunday, check guesses and skipped questions as well as wrong answers. Try those questions again after 7 and 21 days, or at the next revision session for a subject you’ve finished.
+On Sunday, retry wrong, guessed and skipped questions. Use the next Sunday to check any mistakes that keep coming back.

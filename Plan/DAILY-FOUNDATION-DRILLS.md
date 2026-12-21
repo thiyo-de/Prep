@@ -2,38 +2,35 @@
 
 [Study plan](FINAL-PLAN-NOV2026-MAY2027.md) · [Subject checklists](Subject-Checklists/README.md)
 
-## Two 15-minute habits
+## Evening skills · 30 minutes
 
-| Step | Morning · General knowledge | Evening · Typing |
+Find today’s row and use the column for the current date. On Sundays, use this time for English revision as part of your weekly review.
+
+| Day | 1 Jan – 28 Feb | 1 Mar – 30 May | 31 May – 19 Jul |
+|---|---|---|---|
+| Monday | Typing | Computers | Missed topics |
+| Tuesday | English grammar | English grammar | English grammar |
+| Wednesday | Typing | Computers | Computer questions |
+| Thursday | English past questions | English past questions | English past questions + reading |
+| Friday | Typing | Typing | Typing |
+| Saturday | Vocabulary and reading | Vocabulary and reading | Weak topics |
+| Sunday | English revision | English revision | English revision |
+
+[Typing](Subject-Checklists/TYPING-CHECKLIST.md) · [English](Subject-Checklists/ENGLISH-CHECKLIST.md) · [Computers](Subject-Checklists/COMPUTERS-CHECKLIST.md)
+
+**English practice** · Learn one rule on Tuesday. On Thursday, use it to spot errors, improve sentences or fill in blanks from past SSC papers. On Saturday, read a short passage and use new words in your own sentences.
+
+**From 31 May**, include the passage and vocabulary in Thursday’s 30 minutes. Use Monday for a missed topic and Saturday for one you find difficult.
+
+## Day 1 · Friday, 1 January 2027
+
+| When | Subject | Start here |
 |---|---|---|
-| Start | 8 min · Read one small topic. | 5 min · Find F and J by touch. Rest your fingers on the middle row. |
-| Practise | 5 min · Close the PDF and say two facts aloud. | 8 min · Type slowly. Focus on the right keys. |
-| Check | 2 min · Check both facts and mark your page. | 2 min · Find the keys you missed and try again. |
+| Morning · 2 hours | Reasoning | Alphabet positions |
+| Evening · 2½ hours | Maths | Place value and basic sums |
+| Evening · 30 minutes | Friday skill · Typing | Find the home row by touch |
 
-When the 15 minutes are up, move on to your main subject. You have **1 hour 45 minutes in the morning** and **2 hours 45 minutes in the evening**, including breaks.
-
-## Your first week · 1–7 January 2027
-
-Starting later? Begin with the first row and use Sunday for review.
-
-Open the [Food PDF](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=58) or [Food and Nutrition notes, sections 8–9](../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md). Choose English or Tamil. In each page pair, English comes first.
-
-| Date | Morning · one topic | Evening · typing |
-|---|---|---|
-| Fri 1 Jan | pp. 58–59 · Which vitamins dissolve in fat and which in water? | Try `asdf` and `jkl;`. |
-| Sat 2 Jan | pp. 60–61 · What does vitamin A do? Name one food source. | Alternate hands with `fj dk sl a;`. |
-| Sun 3 Jan | Recall one topic from Friday or Saturday before checking the page. | Repeat the two hardest key pairs. |
-| Mon 4 Jan | pp. 60–61 · Name two sources of vitamin C. | Try `ask fall salad`. |
-| Tue 5 Jan | pp. 60–61 · What does vitamin D do? | Type `dad asks` and `a flask`. |
-| Wed 6 Jan | pp. 62–63 · What does calcium do? Name one source. | Try `glass` and `half`. |
-| Thu 7 Jan | pp. 62–63 · What does iron do? Name one source. | Repeat the week’s words and check your mistakes. |
-
-### What to do next
-
-- **Morning** · Continue with the next small heading in the PDF. Review an older topic on Sunday. Once GK is your main subject, use the first 15 minutes to review that lesson.
-- **Evening** · Follow the [typing checklist](Subject-Checklists/TYPING-CHECKLIST.md). Build up to a full 15-minute passage. Spend the rest of the session on your main subject.
-
-## Day 1 exercises
+Use these exercises to start. Continue with the matching checklist when you’re ready.
 
 ### Morning · Reasoning
 
@@ -54,6 +51,18 @@ Open the [Food PDF](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.p
 3. Add 47 and 36. Check by subtracting 36 from your answer.
 
 **Check your answers** · 582 = 500 + 80 + 2. The smaller number is 408. The sum is 83, and 83 − 36 = 47.
+
+### Evening · Typing
+
+Find the raised marks on F and J. Rest your index fingers there. Type `asdf`, `jkl;` and `fj dk sl` slowly. Keep returning to the middle row. Try the words `ask`, `fall` and `salad`. Use the [typing checklist](Subject-Checklists/TYPING-CHECKLIST.md) as you improve.
+
+## What to do next
+
+Keep the morning for your current subject and the evening for Maths. Use the table above to choose the last 30 minutes of practice.
+
+- **First English session · Saturday, 2 January.** Start with English Fundamentals, Video 1. Read “The train leaves at six.” Find the subject and verb. Rewrite it for two trains. Check your answer in [English basics](Subject-Checklists/ENGLISH-CHECKLIST.md).
+- **First Sunday · 3 January.** Review the letters and sums you tried. Repeat a few without looking at the examples. Check your English sentence, then correct any mistakes.
+- **First computer session · Monday, 1 March.** Create a practice folder, save a document inside it and find it again. Use the [computer checklist](Subject-Checklists/COMPUTERS-CHECKLIST.md).
 
 ## Examples for later lessons
 
@@ -104,7 +113,9 @@ Divide the top number by the bottom number, then multiply by 100. For example, 3
 
 “She gave a brief explanation of the new policy.” In this sentence, **concise** has a similar meaning. **Lengthy** means the opposite.
 
-### General awareness
+### General Awareness
+
+When you reach Biology, learn the two vitamin groups from the [Food PDF in English](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=58) or [Tamil](../Notes/General%20Awareness/Materials%20-%20Pdf/01%20FOOD.pdf#page=59). Close it and name the four fat-soluble vitamins. Use [Food and nutrition](../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md) to check.
 
 Cover the answer column and try each question aloud.
 

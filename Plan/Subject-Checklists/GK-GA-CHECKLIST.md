@@ -2,42 +2,44 @@
 
 [Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
-**Every morning · 15 minutes.** Read one small topic for 8 minutes. Close the PDF and recall two facts for 5 minutes. Check them and mark your page in the last 2 minutes.
+**5 March – 8 July · 2 hours in the morning.** Start after Reasoning. Keep the full session for the current topic.
 
-[First week of GK topics](../DAILY-FOUNDATION-DRILLS.md) · [Food and nutrition notes](../../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md)
+## General Awareness · 5 March – 3 June
 
-## When GK becomes your main subject
+Start with GF1 maps and timelines and GF2 everyday terms as you meet them. The 78 study days below are personal targets. The teacher’s original 200-day plan teaches GK alongside other subjects.
 
-After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, including breaks. Use the first 15 minutes to preview or review that same lesson. Finish General Awareness before moving to Static GK.
+| Topic | Teacher’s videos | Checklist | Days |
+|---|---|---|---:|
+| Indian polity | Polity 1–29 | G04 | 10 |
+| History | History 1–38 | G01, G02 | 12 |
+| Geography | Geography 1–20 | G05, G07 | 8 |
+| Indian geography | Indian Geography 1–23 | G06 | 8 |
+| Economics | Economics 1–13 | G08 | 6 |
+| Physics | Physics 1–90 | G09 | 16 |
+| Chemistry | Chemistry 1–68 | G10 | 8 |
+| Biology | 100+ videos listed on page 33 | G11 | 10 |
 
-| What to study | Chapter | How to remember it |
-|---|---|---|
-| Maps, timelines and everyday terms | GF1, GF2 | Mark places on a map. Put three events in order. |
-| Government and the Constitution | G04 | Explain the job of each public body in one line. |
-| History | G01, G02 | Draw a short timeline with the people and places involved. |
-| Geography | G05–G07 | Locate a river, mountain or state without looking at the labels. |
-| Economics | G08 | Explain a term like inflation using the price of an everyday item. |
-| Physics, chemistry and biology | G09–G11 | Sketch a process or match a term to its function. |
-| Discoveries and technology | G13, G14 | Connect a scientist, instrument or mission to its purpose. |
-| Current affairs | G20, G21 | Record what happened, when, where and who was involved. |
-| Static GK | G03, G15–G19, G22 | Match art forms, awards, books, organisations, dates and sports to one memorable fact. |
-| Computers | G12 | Use the [Computers checklist](COMPUTERS-CHECKLIST.md) after Static GK. |
+Use [PDF pages 13–33](../../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf#page=13). Check the course playlist for Physics 41, which the PDF skips. Pick the clips you need to understand a topic. Use your [biology notes](../../Notes/General%20Awareness/Biology/01-Food-and-Nutrition.md) and questions for familiar areas.
 
-## How to practise
+Split large subjects into small lessons, such as one body system or one law of motion. Aim for up to three days per small lesson. Cover environment with Biology, discoveries and technology with science, and current events with the related chapter. Include G13, G14, G20 and G21 in Sunday quizzes.
 
-1. Say two facts before looking at the options. If you mix up two people or events, write the difference in one line.
-2. When this is your main subject, try 20 easy questions. Aim for 14 correct without help before harder questions from past exams.
-3. On Sunday, quiz yourself on covered topics. Check wrong answers, guesses and questions you skipped.
+## Static GK · 4 June – 8 July
 
-**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
+Use **Static GK 1–89** from PDF days 1–89 over 30 study days. Aim for about three entries each morning. The PDF numbers the lessons without naming each topic, so check the titles in your course.
+
+- **G03** · Art, culture, dance and festivals.
+- **G15–G19** · Awards, books, important days, organisations and sports.
+- **G22** · People, places, transport and abbreviations. Include government schemes from G20.
+
+Use the [Computers checklist](COMPUTERS-CHECKLIST.md) for G12 during the 30-minute evening sessions. Start morning revision on 9 July.
+
+**Tick each skill when you can do it without help.**
 
 ## GF1 · Maps and timelines
 
 - [ ] Continents, countries, Indian states and capitals: map basics
 - [ ] Compass directions and map symbols
 - [ ] Timelines, centuries, BCE/CE and chronological order
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
 ## GF2 · Everyday terms
 
@@ -46,8 +48,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Scientific units, observations and experiments: basic meanings
 - [ ] Unfamiliar terms introduced before each audio chapter
 
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
-
 ## G05 · Physical Geography
 
 - [ ] Earth, solar system, latitude and longitude
@@ -55,8 +55,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Earth's structure, rocks and landforms
 - [ ] Atmosphere, weather, climate and winds
 - [ ] Water cycle, oceans and currents
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G06 · Geography of India
 
@@ -67,8 +65,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Transport systems in India
 - [ ] Population and social/economic geography
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G07 · World Geography
 
 - [ ] Continents and major physical regions
@@ -76,8 +72,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] World climate and vegetation
 - [ ] Resources and relevant social/economic geography
 - [ ] Neighbouring countries: key geographical facts
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G04 · Indian Polity & Constitution
 
@@ -91,8 +85,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Constitutional bodies and important amendments
 - [ ] Governance and flagship government schemes
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G01 · Indian History
 
 - [ ] Ancient India: civilisations, Vedic period and early states
@@ -104,8 +96,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Freedom struggle: movements, organisations, leaders and acts
 - [ ] Independence and major post-independence developments at course/PYQ level
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G02 · World History
 
 - [ ] Basic world-history timeline
@@ -115,8 +105,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 
 > Keep this chapter short. Focus on the events in your course and past papers.
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G03 · Indian Art & Culture
 
 - [ ] Indian monuments and important places
@@ -124,8 +112,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Dance, music and theatre
 - [ ] Festivals, crafts and regional traditions
 - [ ] Literary/cultural traditions; book-author lists stay under G16
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G08 · Economics
 
@@ -137,8 +123,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Agriculture, industry and services
 - [ ] Poverty, unemployment and development
 - [ ] Economic reforms and current economic developments
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G09 · Physics
 
@@ -154,8 +138,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Magnetism and electromagnetic effects
 - [ ] Everyday applications and instruments
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G10 · Chemistry
 
 - [ ] Matter, states and physical/chemical changes
@@ -167,8 +149,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Metals, non-metals and corrosion
 - [ ] Carbon and its compounds
 - [ ] Fuels, combustion and common everyday chemicals
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G11 · Biology (Zoology, Botany, Health), Environment & Agriculture
 
@@ -185,8 +165,6 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Pollution and environmental issues in India and the world
 - [ ] Agriculture basics and crop production
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G12 · Computer & IT
 
 - [ ] Computer & IT subtopics in the [Computers checklist](COMPUTERS-CHECKLIST.md)
@@ -201,16 +179,12 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Branches of science
 - [ ] Scientific instruments and what they measure
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G14 · Science & Technology
 
 - [ ] Indian space programmes and satellites
 - [ ] Nuclear research and applications
 - [ ] Major scientific institutions
 - [ ] Important scientific/technological developments and applications
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G18 · UNO, Other International & National Organisations
 
@@ -220,15 +194,11 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Functions, headquarters and relevant founding facts
 - [ ] Current officeholders: dated and verified during revision
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G15 · Honours & Awards
 
 - [ ] Major national and international awards
 - [ ] Award categories and fields
 - [ ] Relevant recipients and award years
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G16 · Books & Authors
 
@@ -236,23 +206,17 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Important books and authors
 - [ ] Recent books/authors from current affairs
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G17 · Important Decades, Years & Days
 
 - [ ] Important national and international days
 - [ ] Relevant years and decades
 - [ ] Annual themes, dated to the correct year
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G19 · Sports
 
 - [ ] Sports terminology and basic rules
 - [ ] Major tournaments, trophies and venues
 - [ ] Relevant winners, records and sporting personalities
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G20 · National Events
 
@@ -261,16 +225,12 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] National developments linked to existing subject chapters
 - [ ] Monthly consolidation and older-month revision
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## G21 · International Events
 
 - [ ] International current events with dates
 - [ ] Summits, agreements and participating countries
 - [ ] Major global developments and organisations involved
 - [ ] Monthly consolidation and older-month revision
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## G22 · Other topics
 
@@ -279,5 +239,3 @@ After Reasoning, use the remaining **1 hour 45 minutes** for General Awareness, 
 - [ ] Remaining relevant static-GK course/PYQ facts
 
 > Keep each fact under its main chapter so you only have one copy to review.
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`

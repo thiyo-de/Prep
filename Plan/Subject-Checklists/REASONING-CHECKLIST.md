@@ -2,150 +2,137 @@
 
 [Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
-**Morning · 1 hour 45 minutes after GK, including breaks.** Finish Reasoning before you start full General Awareness lessons.
+**1 January – 4 March · 54 mornings of 2 hours each.** Start with letters and numbers. Finish with seating arrangements and puzzles.
 
 ## Where to start
 
 Try B, D, F, H. Each letter moves two places forward, so the next letter is J. Explain the pattern before you check the options.
 
-Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dice lesson. Follow PDF days 1–54 in the [study plan](../FINAL-PLAN-NOV2026-MAY2027.md).
+Use RF1 and RF2 for the basics. Fit them into the first few mornings by combining short lessons you already understand. Spend one to three study days on most topics. For the longer sets, split the questions by type and use Sunday to review.
 
-| Question type | Look for | First step |
+## Course order
+
+[PDF pages 13–18](../../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf#page=13) · The left column gives the teacher’s day numbers. Use the titles and video numbers to find the lessons. The codes point to your checklist below.
+
+| PDF days | Topic and videos | Checklist |
 |---|---|---|
-| Dice and figures | R15, R17, R19–R26 | Draw the faces or shapes. Mark what moved, turned or stayed fixed. |
-| Series and missing numbers | R07, R12 | Check the gaps between terms, then try multiplication or letter positions. |
-| Analogy and classification | R01, R04 | Describe the link between two words. Check whether it holds for the next pair. |
-| Codes, words and symbols | R08, R09, R14, R03, R13 | List the letters or symbols and what each stands for. |
-| Statements and conclusions | R10, R16, R18 | Draw circles if they help. Use only the facts given. |
-| Clocks and calendars | R06 | Write down the start and end times or dates. |
-| Family, directions and seating | R02, R05, R11 | Sketch a family tree, a compass or a seating plan. Mark who faces which way. |
+| 1–2 | Dice 1–7 and Matrix | R15, R18 |
+| 3–5 | Number Series 1–4 and Missing Numbers 1–3 | R07, R12 |
+| 6–7 | Number Analogy 1–3 and Classification 1–3 | R01, R04 |
+| 8–11 | Coded Equations 1–3, Alphabet Intro, Alphabetical Series 1–5 and Letter Series 1–4 | R03, R07, R13 |
+| 12–15 | Pair Formation 1–2, dictionary order, word formation, jumbling, logical order and Coding-Decoding 1–7 | R09, R14, R08 |
+| 16–17 | Inequality 1–5 | R03, R18 |
+| 18–21 | Statements and Conclusions 1–3, Cause and Effect 1–2, course of action, Arguments 1–2, assertion and reason, decisions and past questions | R10, R18 |
+| 22–24 | Calendar 1–9 | R06 |
+| 25–29 | Ranking 1–5, address matching and Clock 1–6 | R11, R18, R06 |
+| 30–34 | Venn Diagram 1–5 and Syllogism 1–8 | R16, R10 |
+| 35–37 | Blood Relations 1–7 | R02 |
+| 38–40 | Mirror images, paper folding, figure completion, grouping, dot positions, series, analogy, classification and embedded figures | R19–R26 |
+| 41–42 | Figure Counting 1–5 | R17 |
+| 43–46 | Direction and Distance 1–8 | R05 |
+| 47–50 | Seating arrangements · practise rows and circles separately | R11 |
+| 51–54 | Puzzles · practise ordering and grouping separately | R11, R18 |
 
-## How to practise
+Include data sufficiency, maps, graphs and critical thinking from R18. Draw each setup before solving. On Sunday, retry questions where you missed a clue.
 
-1. Learn one pattern and draw it from memory. Watch for words like *only*, *except* and *at least*.
-2. Try 10–15 easy questions. Aim for 70% correct on your own, then try questions from past exams.
-3. Take a timed set. If you miss a question, redraw the setup and identify the clue you overlooked.
-
-**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
+**Tick each skill when you can do it without help.**
 
 ## RF1 · Letters and numbers
 
-- [x] Alphabet positions: forward and reverse
-- [x] Opposite letter pairs
-- [x] Odd/even numbers and basic number patterns
-- [x] Familiar primes, squares and cubes from Maths
-- [x] Simple letter sequences and position changes
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+- [ ] Alphabet positions: forward and reverse
+- [ ] Opposite letter pairs
+- [ ] Odd/even numbers and basic number patterns
+- [ ] Familiar primes, squares and cubes from Maths
+- [ ] Simple letter sequences and position changes
 
 ## RF2 · Instructions and relationships
 
-- [x] Instructions: not, except, only, neither, at least and at most
-- [x] Left/right, compass directions and turns
-- [x] Family terms, generations and gender clues
-- [x] Comparisons: older/younger, taller/shorter and ranks
-- [x] Simple tables, diagrams and condition checking
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
+- [ ] Instructions: not, except, only, neither, at least and at most
+- [ ] Left/right, compass directions and turns
+- [ ] Family terms, generations and gender clues
+- [ ] Comparisons: older/younger, taller/shorter and ranks
+- [ ] Simple tables, diagrams and condition checking
 
 ## R04 · Classification (verbal)
 
-- [x] Word/category classification
-- [x] Unfamiliar word meanings and category membership: animals, plants, tools, professions, materials and other course/PYQ groups
-- [x] Defining features, subcategories and the specific property that separates the odd item
-- [x] Letter and number classification
-- [x] Similarities, differences and odd-one-out rules
+- [ ] Word/category classification
+- [ ] Unfamiliar word meanings and category membership: animals, plants, tools, professions, materials and other course/PYQ groups
+- [ ] Defining features, subcategories and the specific property that separates the odd item
+- [ ] Letter and number classification
+- [ ] Similarities, differences and odd-one-out rules
 
 > Use the word relationships in R01 to check any facts you need.
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R01 · Analogy or Similarity (verbal)
 
-- [x] Word and meaning-based analogies
-- [x] Letter/alphabet analogies
-- [x] Number and symbolic analogies
-- [x] Consistent relationship rules
+- [ ] Word and meaning-based analogies
+- [ ] Letter/alphabet analogies
+- [ ] Number and symbolic analogies
+- [ ] Consistent relationship rules
 
 ### Word relationships and supporting knowledge
 
-- [x] Word meanings: synonyms, antonyms and degrees of intensity
-- [x] Professions: worker–tool, workplace, task and product
-- [x] Tools/objects and their functions; instruments and what they measure; quantities and units
-- [x] Branches of study and their subjects; medical specialists and their fields
-- [x] Health/science pairs: nutrients and deficiency diseases; diseases and their causes or affected organs
-- [x] Animals: young ones, homes, sounds, groups and male/female terms
-- [x] Plants: parts, functions and products; materials and finished products
-- [x] Part–whole, member–group and item–class relationships
-- [x] Geography pairs: country–capital/currency and place–location
-- [x] Sports: equipment, playing areas, trophies and terminology
-- [x] Books/art and creators; discoveries/inventions and associated people
-- [x] Sequence, stages and life cycles; cause–effect relationships
-- [x] Relationship direction and specificity: distinguish a tool from a product, a cause from a carrier, and a part from a type
+- [ ] Word meanings: synonyms, antonyms and degrees of intensity
+- [ ] Professions: worker–tool, workplace, task and product
+- [ ] Tools/objects and their functions; instruments and what they measure; quantities and units
+- [ ] Branches of study and their subjects; medical specialists and their fields
+- [ ] Health/science pairs: nutrients and deficiency diseases; diseases and their causes or affected organs
+- [ ] Animals: young ones, homes, sounds, groups and male/female terms
+- [ ] Plants: parts, functions and products; materials and finished products
+- [ ] Part–whole, member–group and item–class relationships
+- [ ] Geography pairs: country–capital/currency and place–location
+- [ ] Sports: equipment, playing areas, trophies and terminology
+- [ ] Books/art and creators; discoveries/inventions and associated people
+- [ ] Sequence, stages and life cycles; cause–effect relationships
+- [ ] Relationship direction and specificity: distinguish a tool from a product, a cause from a carrier, and a part from a type
 
 > Add examples from past exam questions as you find them.
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R07 · Series (verbal)
 
-- [x] Required calculation recall from Maths/RF1: operations, odd/even numbers, primes, squares and cubes
-- [x] Number-series differences, ratios, squares and cubes
-- [x] Letter and alphanumeric series
-- [x] Alternating and interleaved patterns
-- [x] Missing/wrong terms and trends
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Required calculation recall from Maths/RF1: operations, odd/even numbers, primes, squares and cubes
+- [ ] Number-series differences, ratios, squares and cubes
+- [ ] Letter and alphanumeric series
+- [ ] Alternating and interleaved patterns
+- [ ] Missing/wrong terms and trends
 
 ## R12 · Finding the Missing Number
 
-- [x] Missing numbers in rows, columns and grids
-- [x] Number figures and grouped relations
-- [x] Arithmetic-rule consistency across examples
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Missing numbers in rows, columns and grids
+- [ ] Number figures and grouped relations
+- [ ] Arithmetic-rule consistency across examples
 
 ## R08 · Coding-Decoding
 
-- [x] Letter shifts, reversal and alphabet-position codes
-- [x] Number and symbol codes
-- [x] Word/substitution codes
-- [x] Mixed-case letter and number matching
-- [x] Multi-step code applications
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Letter shifts, reversal and alphabet-position codes
+- [ ] Number and symbol codes
+- [ ] Word/substitution codes
+- [ ] Mixed-case letter and number matching
+- [ ] Multi-step code applications
 
 ## R09 · Word Formation
 
-- [x] Word building from given letters
-- [x] Letter-frequency and repetition limits
-- [x] Valid-word and jumbling questions
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Word building from given letters
+- [ ] Letter-frequency and repetition limits
+- [ ] Valid-word and jumbling questions
 
 ## R14 · Arrangement of Words in a Logical Order (Alphabetical Order)
 
-- [x] Dictionary/alphabetical order
-- [x] First-different-letter comparison
-- [x] Logical order of events and word groups
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Dictionary/alphabetical order
+- [ ] First-different-letter comparison
+- [ ] Logical order of events and word groups
 
 ## R03 · Symbols & Notations
 
-- [x] Symbol substitution for mathematical operations
-- [x] Interchange of signs/numbers and equation checking
-- [x] Comparison symbols and inequality chains
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
+- [ ] Symbol substitution for mathematical operations
+- [ ] Interchange of signs/numbers and equation checking
+- [ ] Comparison symbols and inequality chains
 
 ## R13 · Arithmetical Problems
 
 - [ ] Quantities and relationships in word problems
 - [ ] Arithmetic reasoning with basic operations
 - [ ] Units, comparisons and condition-based calculations
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R02 · Blood Relationship
 
@@ -155,8 +142,6 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Coded and statement-based relationships
 - [ ] Gender clues and relationships that cannot be determined
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R05 · Direction & Distance Test
 
 - [ ] Compass vocabulary from RF2: cardinal/intermediate directions, clockwise/anticlockwise and quarter/half turns
@@ -165,8 +150,6 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Distance travelled versus displacement
 - [ ] Shortest-distance questions
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R06 · Calendars and clocks
 
 - [ ] Days, dates, weeks and calendar basics
@@ -174,15 +157,11 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Clock hands and angles
 - [ ] Time gain/loss and related course/PYQ questions
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R16 · Logical Venn-Diagram
 
 - [ ] Separate, overlapping and subset relationships
 - [ ] Two/three-set Venn diagrams
 - [ ] Counts, intersections and avoiding double counting
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R10 · Syllogism, Statement & Conclusions
 
@@ -190,8 +169,6 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Venn/counterexample methods
 - [ ] Definite conclusions versus possibilities
 - [ ] Statement-conclusion and drawing inferences
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R11 · Ranking/Arrangement/Problem Solving
 
@@ -202,15 +179,11 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Table-based grouping and scheduling puzzles
 - [ ] Condition consistency and elimination
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R15 · Cubes and dice
 
 - [ ] Dice: adjacent and opposite faces
 - [ ] Rotations, cube nets and spatial visualisation
 - [ ] Painted cubes and cut-cube counting
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R17 · Figure Counting
 
@@ -219,15 +192,11 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Other specified shapes in course/PYQ questions
 - [ ] Systematic counting and overlap rules
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R19 · Series (non-verbal)
 
 - [ ] Position, rotation and element-count changes
 - [ ] Alternating visual patterns
 - [ ] Figural sequences and trends
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R20 · Analogy (non-verbal)
 
@@ -235,14 +204,10 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Rotation, reflection, addition and removal
 - [ ] Analogy-rule consistency
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R21 · Classification (non-verbal)
 
 - [ ] Shape, position and element classification
 - [ ] Common visual properties and odd figures
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R22 · Mirror Image and Water Image (non-verbal)
 
@@ -250,15 +215,11 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Letters, numbers and asymmetric shapes
 - [ ] Reflection versus rotation
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R23 · Paper Cutting, Folding & Punching (non-verbal)
 
 - [ ] Single and multiple folds
 - [ ] Cuts and punched holes
 - [ ] Reverse unfolding and symmetry
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R24 · Completion of Figural Pattern (non-verbal)
 
@@ -266,21 +227,15 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Orientation and symmetry
 - [ ] Missing portions of patterns
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R25 · Embedded Figure (non-verbal)
 
 - [ ] Target shapes hidden within extra lines
 - [ ] Proportions and permitted orientations
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## R26 · Find the odd figure
 
 - [ ] Visual-rule identification
 - [ ] Deviating figure and mismatch types
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## R18 · Other topics
 
@@ -295,7 +250,3 @@ Start with **RF1** and **RF2**. Then find **R15** for your teacher’s first Dic
 - [ ] Spatial orientation and visualisation: mixed applications after R05/R15/R19
 - [ ] Critical thinking and problem solving
 - [ ] Emotional and social intelligence
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
----

@@ -2,29 +2,46 @@
 
 [Study plan](../FINAL-PLAN-NOV2026-MAY2027.md) · [All checklists](README.md) · [Study materials](../STUDY-RESOURCES.md)
 
-**Evening · 2 hours 45 minutes after typing, including breaks.** Start after you finish Maths. Keep reading, grammar and vocabulary inside this session.
+**78 sessions · 30 minutes each**, plus Sunday revision. Start on Saturday, 2 January with **English Fundamentals, Video 1**.
 
-## Where to start
+## What to practise each week
 
-Read “The train leaves at six.” Who or what is the sentence about? **The train** is the subject. **Leaves** is the verb. Now replace *the train* with *the trains*. The verb changes to *leave*.
-
-| Lesson | Chapter | What to try |
+| Day | Focus | What to do |
 |---|---|---|
-| Sentences and parts of speech | EF1 | Find the subject and verb in a short sentence. |
-| Nouns and words that describe them | EF2 | Replace a noun with a pronoun. Check what the pronoun refers to. |
-| Verbs and tenses | EF3 | Say the same thing about yesterday, today and tomorrow. |
-| Errors, corrections and blanks | E01, E02, E05 | Read the whole sentence. Explain your choice. |
-| Voice and reported speech | E03, E04 | Find who did the action or said the words. Keep the meaning when you rewrite it. |
-| Vocabulary and spelling | E06–E10 | Use a new word in a sentence. Recall its meaning the next day. |
-| Reading and sentence order | E11–E13 | Look for links between sentences. Point to the words that support your answer. |
+| Tuesday | Grammar | Learn one rule and write two sentences using it. |
+| Thursday | Past SSC questions | Apply Tuesday’s rule. Spot errors, improve sentences or fill in blanks. Explain why each answer fits. |
+| Saturday through 30 May | Vocabulary and reading | Read a short passage, answer a question about it and use two new words in sentences. |
+| Sunday | Revision | Retry the questions you missed and recall the new words without looking. |
 
-## How to practise
+**From 31 May to 19 July**, use a short comprehension passage from a past paper on Thursday. Practise vocabulary from the same passage within the 30 minutes. Saturday stays available for weak topics.
 
-1. Follow PDF days 91–166 and page 33. Write one example of each rule in your own words.
-2. Try 10–15 easy questions. Aim for 70% correct on your own, then try past questions. Explain why the other choices fail.
-3. Once a week, use 15 minutes of this session for a timed set. Keep track of repeated mistakes and confusing words.
+## Start with sentences
 
-**When to tick a box** · Try the skill without help. Tick it once you can explain the step and do it on your own. Revisit mistakes after 7 and 21 days, or when you next revise this subject.
+Read “The train leaves at six.” **The train** is the subject. **Leaves** is the verb. Replace *the train* with *the trains*. The verb changes to *leave*.
+
+Use EF1–EF3 before harder grammar questions. If a rule is still difficult after Thursday’s practice, continue with it next Tuesday.
+
+## Course order
+
+Use [PDF pages 22–29](../../TARGET%202027%20-%20200%20DAY%20TIMETABLE.pdf#page=22) and page 33. You have 39 hours outside Sunday revision, so use selected examples and clips. The table lists the available videos.
+
+| PDF days | Topic and videos | Checklist |
+|---|---|---|
+| 91–92 | Fundamentals 1–4 | EF1 |
+| 93–102 | Verb 1–14 and Verb Practice 1–4 | EF3 |
+| 103–106 | Tense 1–8 and Tense Practice 1–2 | EF3 |
+| 107–109 | Conjunction 1–5 and Practice 1–3 | EF2 |
+| 110–114 | Noun 1–5 and Pronoun 1–7 | EF2 |
+| 115–123 | Voice 1–10 and Narration 1–8 | E03, E04 |
+| 124–132 | Preposition 1–8, Practice 1–2 and Fixed Preposition 1–19 | EF2, E05 |
+| 133–138 | Question Tag 1–4, Article 1–4, Adjectives 1–5 and Adverb 1–5 | EF2, EF3 |
+| 139–155 | English DNA 1–52 | Practise errors, corrections and blanks with E01, E02 and E05 |
+| 156–160 | PQRS 1–20 · put sentences in order | E11 |
+| 161–166 | Top 500 Vocabulary 1–12 | E06–E10 |
+
+Check the playlist for Adverb 3. The PDF skips that number. Page 33 also lists English DNA and past vocabulary questions. Include cloze tests and reading comprehension (E12–E13) in your practice. Give extra gap sessions to repeated errors.
+
+**Tick each skill when you can do it without help.**
 
 ## EF1 · Sentences and parts of speech
 
@@ -56,8 +73,6 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Conjunction: connections between words and clauses
 - [ ] Interjection: short expressions of feeling
 - [ ] Word function in context: the same word used in different roles
-
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
 
 ## EF2 · Nouns, pronouns and describing words
 
@@ -125,8 +140,6 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 
 > See EF3 for verbs. Use these rules later in E01, E02 and E05.
 
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
-
 ## EF3 · Verbs, tenses and agreement
 
 ### Verbs
@@ -160,8 +173,6 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Phrases/clauses and simple, compound and complex sentences
 - [ ] Modifiers, parallelism and sentence-structure errors
 
-> **My score** `__/__` · Day 7 `__` · Day 21 `__` · Next step `__`
-
 ## E01 · Common Errors
 
 - [ ] Noun, pronoun, article and determiner errors
@@ -170,8 +181,6 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Sentence structure, modifiers and parallelism
 - [ ] Error identification, correction and no-error cases
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E02 · Improvement of Sentences
 
 - [ ] Grammar-based sentence improvement
@@ -179,15 +188,11 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Concise and parallel sentence structures
 - [ ] No-improvement cases
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E05 · Fill in the Blanks
 
 - [ ] Grammar-based blanks
 - [ ] Vocabulary and collocation-based blanks
 - [ ] Single/multiple blanks and whole-sentence meaning
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## E03 · Transformation of Sentences (Active/Passive)
 
@@ -197,8 +202,6 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Questions and sentences with two objects
 - [ ] Meaning preservation and unsuitable passive constructions
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E04 · Direct/Indirect Speech
 
 - [ ] Reporting verbs and reported statements
@@ -207,23 +210,17 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Yes/no and wh-questions
 - [ ] Commands, requests, advice and exclamations
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E06 · Synonyms
 
 - [ ] Word meanings and word classes
 - [ ] Synonyms in context
 - [ ] Close meanings and usage differences
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E07 · Antonyms
 
 - [ ] Antonyms in context
 - [ ] Prefixes and opposite meanings
 - [ ] Confusing antonym pairs
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## E08 · One Word Substitution/Group of Words
 
@@ -232,23 +229,17 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Actions, situations and other course/PYQ word groups
 - [ ] Similar substitutions and contextual usage
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E09 · Idioms/Phrases
 
 - [ ] Idioms and their contextual meanings
 - [ ] Common phrases and collocations
 - [ ] Phrasal verbs and meaning changes
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E10 · Spelling
 
 - [ ] Spelling patterns and common misspellings
 - [ ] Prefixes, suffixes and confusing word forms
 - [ ] Homonyms, homophones and commonly confused words
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## E11 · Arrangement of Sentences
 
@@ -257,16 +248,12 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Pronoun references, connectors and linking pairs
 - [ ] Time order, cause/effect and logical sequence
 
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
 ## E12 · Cloze Test
 
 - [ ] Passage context and overall meaning
 - [ ] Grammar, vocabulary and collocation clues
 - [ ] Connections across sentences
 - [ ] Completed-passage consistency
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
 
 ## E13 · Comprehension Test
 
@@ -277,7 +264,3 @@ Use a short passage to practise. See EF2 for pronouns and connecting words, then
 - [ ] Vocabulary, tone and author's purpose
 - [ ] Reports, editorials and current-affairs passages
 - [ ] Multiple-passage timed practice
-
-> **Practice** `__/__` · Timed `__` · Day 7 `__` · Day 21 `__` · Colour `__` · Notes p. `__`
-
----
